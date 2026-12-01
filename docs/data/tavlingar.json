@@ -1,21 +1,6 @@
 {
- "uppdaterad": "2026-11-30",
+ "uppdaterad": "2026-12-01",
  "tavlingar": [
-  {
-   "id": "56911",
-   "datum": "2026-11-30",
-   "slutdatum": "2026-11-30",
-   "typ": "Specialsök",
-   "klubb": "Fagersta Brukshundklubb",
-   "distrikt": "Västmanland",
-   "status": "closed",
-   "anmalan_start": "2026-11-10 13:44",
-   "anmalan_slut": "2026-11-09 23:59",
-   "klasser": [
-    "Specialsök klass 1"
-   ],
-   "url": "http://www.fagerstabk.com"
-  },
   {
    "id": "55599",
    "datum": "2026-12-02",
@@ -692,7 +677,7 @@
    "typ": "Rallylydnad",
    "klubb": "Kiruna brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "opened",
+   "status": "late",
    "anmalan_start": "2026-10-04 17:36",
    "anmalan_slut": "2026-11-28 23:59",
    "klasser": [
@@ -712,7 +697,7 @@
    "typ": "Rallylydnad",
    "klubb": "Kiruna brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "opened",
+   "status": "late",
    "anmalan_start": "2026-10-04 17:36",
    "anmalan_slut": "2026-11-29 23:59",
    "klasser": [
@@ -1749,6 +1734,22 @@
    "url": "www.gavlebk.se"
   },
   {
+   "id": "57030",
+   "datum": "2027-02-06",
+   "slutdatum": "2027-02-06",
+   "typ": "Specialsök",
+   "klubb": "Osby Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 16:11",
+   "anmalan_slut": "2027-01-16 23:59",
+   "klasser": [
+    "Specialsök klass 1",
+    "Specialsök klass 1"
+   ],
+   "url": "www.osby-brukshundklubb.se"
+  },
+  {
    "id": "55649",
    "datum": "2027-02-07",
    "slutdatum": "2027-02-07",
@@ -1994,6 +1995,21 @@
     "Rallylydnad nybörjare"
    ],
    "url": "http://www.kungalvbk.com/"
+  },
+  {
+   "id": "57031",
+   "datum": "2027-02-14",
+   "slutdatum": "2027-02-14",
+   "typ": "Specialsök",
+   "klubb": "Osby Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 16:13",
+   "anmalan_slut": "2027-01-24 23:59",
+   "klasser": [
+    "Specialsök klass 2"
+   ],
+   "url": "www.osby-brukshundklubb.se"
   },
   {
    "id": "56585",
@@ -3943,6 +3959,36 @@
    "url": "http://www.falkenbergsbk.se"
   },
   {
+   "id": "57018",
+   "datum": "2027-04-04",
+   "slutdatum": "2027-04-04",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:40",
+   "anmalan_slut": "2027-03-14 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
+   "id": "57019",
+   "datum": "2027-04-04",
+   "slutdatum": "2027-04-04",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:41",
+   "anmalan_slut": "2027-03-14 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
    "id": "55989",
    "datum": "2027-04-04",
    "slutdatum": "2027-04-04",
@@ -5188,6 +5234,21 @@
    "klasser": [
     "Lydnad Startklass",
     "Lydnadsklass 1"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
+   "id": "57017",
+   "datum": "2027-04-17",
+   "slutdatum": "2027-04-17",
+   "typ": "Exteriörbeskrivning",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:36",
+   "anmalan_slut": "2027-03-27 23:59",
+   "klasser": [
+    "Exteriörbeskrivning"
    ],
    "url": "http:///www.flensbrukshundklubb.se"
   },
@@ -7522,6 +7583,36 @@
    "url": ""
   },
   {
+   "id": "57020",
+   "datum": "2027-05-01",
+   "slutdatum": "2027-05-01",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:42",
+   "anmalan_slut": "2027-04-10 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
+   "id": "57021",
+   "datum": "2027-05-01",
+   "slutdatum": "2027-05-01",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:44",
+   "anmalan_slut": "2027-04-10 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
    "id": "56564",
    "datum": "2027-05-01",
    "slutdatum": "2027-05-01",
@@ -7721,6 +7812,23 @@
     "Patrullhund elit"
    ],
    "url": "www.ljusdalsbrukshundklubb.se"
+  },
+  {
+   "id": "57009",
+   "datum": "2027-05-01",
+   "slutdatum": "2027-05-01",
+   "typ": "Rallylydnad",
+   "klubb": "Marks Brukshundklubb",
+   "distrikt": "Västra",
+   "status": "opened",
+   "anmalan_start": "2026-11-30 20:39",
+   "anmalan_slut": "2027-04-10 23:59",
+   "klasser": [
+    "Rallylydnad mästare",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "http://www.marksbk.se"
   },
   {
    "id": "56756",
@@ -8477,6 +8585,21 @@
    "url": "http://vasbybrukshundklubb.se/"
   },
   {
+   "id": "55774",
+   "datum": "2027-05-06",
+   "slutdatum": "2027-05-06",
+   "typ": "Mondioring",
+   "klubb": "Enköpings Brukshundklubb",
+   "distrikt": "Uppland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 10:21",
+   "anmalan_slut": "2027-04-15 23:59",
+   "klasser": [
+    "STMR"
+   ],
+   "url": "www.enkopingsbk.se"
+  },
+  {
    "id": "55490",
    "datum": "2027-05-06",
    "slutdatum": "2027-05-06",
@@ -8742,6 +8865,24 @@
    "url": "https://osthammarsbk.wordpress.com/"
   },
   {
+   "id": "55775",
+   "datum": "2027-05-07",
+   "slutdatum": "2027-05-07",
+   "typ": "Mondioring",
+   "klubb": "Enköpings Brukshundklubb",
+   "distrikt": "Uppland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 10:21",
+   "anmalan_slut": "2027-04-16 23:59",
+   "klasser": [
+    "MR1",
+    "MRLH1",
+    "MR2",
+    "MRLH2"
+   ],
+   "url": "www.enkopingsbk.se"
+  },
+  {
    "id": "55603",
    "datum": "2027-05-07",
    "slutdatum": "2027-05-07",
@@ -8861,6 +9002,24 @@
     "Spår appellklass"
    ],
    "url": "http://www.edsbrukshundklubb.se"
+  },
+  {
+   "id": "55777",
+   "datum": "2027-05-08",
+   "slutdatum": "2027-05-08",
+   "typ": "Mondioring",
+   "klubb": "Enköpings Brukshundklubb",
+   "distrikt": "Uppland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 10:21",
+   "anmalan_slut": "2027-04-17 23:59",
+   "klasser": [
+    "MR1",
+    "MRLH1",
+    "MR3",
+    "MRLH3"
+   ],
+   "url": "www.enkopingsbk.se"
   },
   {
    "id": "56022",
@@ -13065,6 +13224,26 @@
    "url": "Borlangebk.se"
   },
   {
+   "id": "54703",
+   "datum": "2027-06-05",
+   "slutdatum": "2027-06-05",
+   "typ": "Rallylydnad",
+   "klubb": "Fagersta KK",
+   "distrikt": "Västmanland",
+   "status": "opened",
+   "anmalan_start": "2026-04-14 07:20",
+   "anmalan_slut": "2027-05-15 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning",
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad"
+   ],
+   "url": "http://www.fagerstakk.se"
+  },
+  {
    "id": "55693",
    "datum": "2027-06-05",
    "slutdatum": "2027-06-05",
@@ -13633,6 +13812,22 @@
     "Spår elitklass"
    ],
    "url": "http://www.fagerstabk.com"
+  },
+  {
+   "id": "54704",
+   "datum": "2027-06-06",
+   "slutdatum": "2027-06-06",
+   "typ": "Rallylydnad",
+   "klubb": "Fagersta KK",
+   "distrikt": "Västmanland",
+   "status": "published",
+   "anmalan_start": "2026-04-14 07:19",
+   "anmalan_slut": "2027-05-16 23:59",
+   "klasser": [
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "http://www.fagerstakk.se"
   },
   {
    "id": "56121",
@@ -14925,26 +15120,6 @@
    "url": "www.avestabrukshundklubb.com"
   },
   {
-   "id": "54703",
-   "datum": "2027-06-19",
-   "slutdatum": "2027-06-19",
-   "typ": "Rallylydnad",
-   "klubb": "Fagersta KK",
-   "distrikt": "Västmanland",
-   "status": "opened",
-   "anmalan_start": "2026-04-14 07:20",
-   "anmalan_slut": "2027-05-29 23:59",
-   "klasser": [
-    "Rallylydnad nybörjare",
-    "Rallylydnad nybörjare",
-    "Rallylydnad fortsättning",
-    "Rallylydnad fortsättning",
-    "Rallylydnad avancerad",
-    "Rallylydnad avancerad"
-   ],
-   "url": "http://www.fagerstakk.se"
-  },
-  {
    "id": "55993",
    "datum": "2027-06-19",
    "slutdatum": "2027-06-19",
@@ -15321,22 +15496,6 @@
     "Sök elitklass"
    ],
    "url": "www.avestabrukshundklubb.com"
-  },
-  {
-   "id": "54704",
-   "datum": "2027-06-20",
-   "slutdatum": "2027-06-20",
-   "typ": "Rallylydnad",
-   "klubb": "Fagersta KK",
-   "distrikt": "Västmanland",
-   "status": "published",
-   "anmalan_start": "2026-04-14 07:19",
-   "anmalan_slut": "2027-05-30 23:59",
-   "klasser": [
-    "Rallylydnad mästare",
-    "Rallylydnad mästare"
-   ],
-   "url": "http://www.fagerstakk.se"
   },
   {
    "id": "55696",
@@ -16693,6 +16852,21 @@
    "url": "http://www.vastramedelpad.nu/"
   },
   {
+   "id": "57001",
+   "datum": "2027-07-31",
+   "slutdatum": "2027-07-31",
+   "typ": "Mondioring",
+   "klubb": "Blekinges distrikt",
+   "distrikt": "Blekinge",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 10:20",
+   "anmalan_slut": "2027-07-10 23:59",
+   "klasser": [
+    "MR3"
+   ],
+   "url": "Modprovet.se ; sbkblekinge.se"
+  },
+  {
    "id": "55964",
    "datum": "2027-07-31",
    "slutdatum": "2027-07-31",
@@ -17074,23 +17248,6 @@
     "Sök appellklass"
    ],
    "url": ""
-  },
-  {
-   "id": "55550",
-   "datum": "2027-08-08",
-   "slutdatum": "2027-08-08",
-   "typ": "Rallylydnad",
-   "klubb": "Osby Brukshundklubb",
-   "distrikt": "Skåne",
-   "status": "opened",
-   "anmalan_start": "2026-10-05 08:19",
-   "anmalan_slut": "2027-07-18 23:59",
-   "klasser": [
-    "Rallylydnad mästare",
-    "Rallylydnad mästare",
-    "Rallylydnad mästare"
-   ],
-   "url": "www.osby-brukshundklubb.se"
   },
   {
    "id": "55856",
@@ -17547,6 +17704,36 @@
     "Rapport elitklass"
    ],
    "url": "www.enkopingsbk.se"
+  },
+  {
+   "id": "57022",
+   "datum": "2027-08-15",
+   "slutdatum": "2027-08-15",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:45",
+   "anmalan_slut": "2027-07-25 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
+   "id": "57023",
+   "datum": "2027-08-15",
+   "slutdatum": "2027-08-15",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:46",
+   "anmalan_slut": "2027-07-25 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
   },
   {
    "id": "55605",
@@ -18188,6 +18375,23 @@
     "Rallylydnad mästare"
    ],
    "url": "http://www.marksbk.se"
+  },
+  {
+   "id": "55550",
+   "datum": "2027-08-22",
+   "slutdatum": "2027-08-22",
+   "typ": "Rallylydnad",
+   "klubb": "Osby Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-10-05 08:19",
+   "anmalan_slut": "2027-08-01 23:59",
+   "klasser": [
+    "Rallylydnad mästare",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "www.osby-brukshundklubb.se"
   },
   {
    "id": "55965",
@@ -18895,6 +19099,36 @@
     "Lydnadsklass 3"
    ],
    "url": "www.enkopingsbk.se"
+  },
+  {
+   "id": "57024",
+   "datum": "2027-09-04",
+   "slutdatum": "2027-09-04",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:48",
+   "anmalan_slut": "2027-08-14 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
+   "id": "57025",
+   "datum": "2027-09-04",
+   "slutdatum": "2027-09-04",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:49",
+   "anmalan_slut": "2027-08-14 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
   },
   {
    "id": "55913",
@@ -19666,6 +19900,24 @@
    "url": "https://www.edsbynsbk.se/"
   },
   {
+   "id": "55783",
+   "datum": "2027-09-11",
+   "slutdatum": "2027-09-11",
+   "typ": "Mondioring",
+   "klubb": "Enköpings Brukshundklubb",
+   "distrikt": "Uppland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 10:20",
+   "anmalan_slut": "2027-08-21 23:59",
+   "klasser": [
+    "MR1",
+    "MRLH1",
+    "MR2",
+    "MRLH2"
+   ],
+   "url": "www.enkopingsbk.se"
+  },
+  {
    "id": "56357",
    "datum": "2027-09-11",
    "slutdatum": "2027-09-11",
@@ -20110,6 +20362,24 @@
     "IGP-3"
    ],
    "url": "www.dtbk.se"
+  },
+  {
+   "id": "55784",
+   "datum": "2027-09-12",
+   "slutdatum": "2027-09-12",
+   "typ": "Mondioring",
+   "klubb": "Enköpings Brukshundklubb",
+   "distrikt": "Uppland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 10:20",
+   "anmalan_slut": "2027-08-22 23:59",
+   "klasser": [
+    "MR1",
+    "MRLH1",
+    "MR2",
+    "MRLH2"
+   ],
+   "url": "www.enkopingsbk.se"
   },
   {
    "id": "55731",
@@ -22252,6 +22522,21 @@
    "url": "Borlangebk.se"
   },
   {
+   "id": "57026",
+   "datum": "2027-10-03",
+   "slutdatum": "2027-10-03",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:50",
+   "anmalan_slut": "2027-09-12 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
    "id": "55577",
    "datum": "2027-10-03",
    "slutdatum": "2027-10-03",
@@ -22576,6 +22861,36 @@
     "Rallylydnad mästare"
    ],
    "url": "http://www.sbk-ovik.se/"
+  },
+  {
+   "id": "57027",
+   "datum": "2027-10-09",
+   "slutdatum": "2027-10-09",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:52",
+   "anmalan_slut": "2027-09-18 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
+   "id": "57028",
+   "datum": "2027-10-09",
+   "slutdatum": "2027-10-09",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 11:53",
+   "anmalan_slut": "2027-09-18 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
   },
   {
    "id": "55594",
@@ -22996,6 +23311,21 @@
     "Lydnadsklass 3"
    ],
    "url": "www.falubk.org"
+  },
+  {
+   "id": "57029",
+   "datum": "2027-10-16",
+   "slutdatum": "2027-10-16",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Flens Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-01 15:40",
+   "anmalan_slut": "2027-09-25 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http:///www.flensbrukshundklubb.se"
   },
   {
    "id": "56246",
