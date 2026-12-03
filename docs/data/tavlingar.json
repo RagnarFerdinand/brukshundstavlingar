@@ -1,39 +1,6 @@
 {
- "uppdaterad": "2026-12-01",
+ "uppdaterad": "2026-12-03",
  "tavlingar": [
-  {
-   "id": "55599",
-   "datum": "2026-12-02",
-   "slutdatum": "2026-12-02",
-   "typ": "Rallylydnad",
-   "klubb": "Curly Coated Retriever Klubben",
-   "distrikt": "Rasklubb",
-   "status": "closed",
-   "anmalan_start": "2026-09-23 14:59",
-   "anmalan_slut": "2026-11-11 23:59",
-   "klasser": [
-    "Rallylydnad mästare",
-    "Rallylydnad mästare",
-    "Rallylydnad mästare"
-   ],
-   "url": "curlycoated.se"
-  },
-  {
-   "id": "54672",
-   "datum": "2026-12-02",
-   "slutdatum": "2026-12-02",
-   "typ": "Rallylydnad",
-   "klubb": "Gagnef-Floda Brukshundklubb",
-   "distrikt": "Dalarna",
-   "status": "closed",
-   "anmalan_start": "2026-04-09 15:55",
-   "anmalan_slut": "2026-11-11 23:59",
-   "klasser": [
-    "Rallylydnad mästare",
-    "Rallylydnad mästare"
-   ],
-   "url": "www.g-fbk.se"
-  },
   {
    "id": "56255",
    "datum": "2026-12-03",
@@ -45,8 +12,7 @@
    "anmalan_start": "2026-10-20 17:35",
    "anmalan_slut": "2026-11-12 23:59",
    "klasser": [
-    "Specialsök klass 1",
-    "Specialsök klass 2"
+    "Specialsök klass 1"
    ],
    "url": "http://www.nynasbk.com"
   },
@@ -103,7 +69,7 @@
    "typ": "Specialsök",
    "klubb": "Burlövs Brukshundklubb",
    "distrikt": "Skåne",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-11-30 01:12",
    "anmalan_slut": "2026-11-14 23:59",
    "klasser": [
@@ -717,7 +683,7 @@
    "typ": "Lydnad",
    "klubb": "Gävle Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-04-29 17:41",
    "anmalan_slut": "2026-12-01 23:59",
    "klasser": [
@@ -8946,6 +8912,22 @@
    "url": "http://www.arvikabrukshundklubb.se/df327f1d0a1c4821af4ccfeae5114696.html"
   },
   {
+   "id": "57034",
+   "datum": "2027-05-08",
+   "slutdatum": "2027-05-08",
+   "typ": "Lydnad",
+   "klubb": "Billinge Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-02 18:58",
+   "anmalan_slut": "2027-04-17 23:59",
+   "klasser": [
+    "Lydnad Startklass",
+    "Lydnad Startklass"
+   ],
+   "url": "http://www.billingebk.se"
+  },
+  {
    "id": "56188",
    "datum": "2027-05-08",
    "slutdatum": "2027-05-08",
@@ -10406,9 +10388,10 @@
    "klubb": "Surahammars Brukshundklubb",
    "distrikt": "Västmanland",
    "status": "opened",
-   "anmalan_start": "2026-11-29 19:43",
-   "anmalan_slut": "2027-04-24 23:59",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
+    "Rallylydnad nybörjare",
     "Rallylydnad nybörjare"
    ],
    "url": "www.surabk.com"
@@ -12599,9 +12582,11 @@
    "klubb": "Surahammars Brukshundklubb",
    "distrikt": "Västmanland",
    "status": "opened",
-   "anmalan_start": "2026-11-29 19:47",
-   "anmalan_slut": "2027-05-08 23:59",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad fortsättning",
     "Rallylydnad nybörjare",
     "Rallylydnad fortsättning"
    ],
@@ -18714,9 +18699,11 @@
    "klubb": "Surahammars Brukshundklubb",
    "distrikt": "Västmanland",
    "status": "opened",
-   "anmalan_start": "2026-11-29 19:46",
-   "anmalan_slut": "2027-08-07 23:59",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
+    "Rallylydnad avancerad",
+    "Rallylydnad mästare",
     "Rallylydnad avancerad",
     "Rallylydnad mästare"
    ],
@@ -19266,9 +19253,11 @@
    "klubb": "Surahammars Brukshundklubb",
    "distrikt": "Västmanland",
    "status": "opened",
-   "anmalan_start": "2026-11-29 19:44",
-   "anmalan_slut": "2027-08-14 23:59",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
+    "Rallylydnad fortsättning",
+    "Rallylydnad avancerad",
     "Rallylydnad fortsättning",
     "Rallylydnad avancerad"
    ],
@@ -21341,6 +21330,21 @@
    "url": "http://skurupsbrukshundklubb.com/"
   },
   {
+   "id": "57036",
+   "datum": "2027-09-19",
+   "slutdatum": "2027-09-19",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Solna-Sundbybergs Brukshundklubb",
+   "distrikt": "Stockholm",
+   "status": "opened",
+   "anmalan_start": "2026-12-02 16:00",
+   "anmalan_slut": "2027-08-29 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.sosubk.com"
+  },
+  {
    "id": "56076",
    "datum": "2027-09-19",
    "slutdatum": "2027-09-19",
@@ -22169,6 +22173,21 @@
     "Spår appellklass"
    ],
    "url": "http://www.borasbk.se"
+  },
+  {
+   "id": "57035",
+   "datum": "2027-10-02",
+   "slutdatum": "2027-10-02",
+   "typ": "Bruks",
+   "klubb": "Billinge Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-02 18:58",
+   "anmalan_slut": "2027-09-11 23:59",
+   "klasser": [
+    "Spår appellklass"
+   ],
+   "url": "http://www.billingebk.se"
   },
   {
    "id": "56909",
