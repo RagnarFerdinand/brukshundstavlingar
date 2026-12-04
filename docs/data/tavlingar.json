@@ -1,21 +1,6 @@
 {
- "uppdaterad": "2026-12-03",
+ "uppdaterad": "2026-12-04",
  "tavlingar": [
-  {
-   "id": "56255",
-   "datum": "2026-12-03",
-   "slutdatum": "2026-12-03",
-   "typ": "Specialsök",
-   "klubb": "Nynäshamns Brukshundklubb",
-   "distrikt": "Sörmland",
-   "status": "closed",
-   "anmalan_start": "2026-10-20 17:35",
-   "anmalan_slut": "2026-11-12 23:59",
-   "klasser": [
-    "Specialsök klass 1"
-   ],
-   "url": "http://www.nynasbk.com"
-  },
   {
    "id": "55473",
    "datum": "2026-12-04",
@@ -1878,6 +1863,24 @@
     "Rallylydnad mästare"
    ],
    "url": "http://www.ulricehamnsbk.se"
+  },
+  {
+   "id": "57016",
+   "datum": "2027-02-13",
+   "slutdatum": "2027-02-13",
+   "typ": "Rallylydnad",
+   "klubb": "Åre Brukshundklubb",
+   "distrikt": "Mellannorrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-03 19:35",
+   "anmalan_slut": "2027-01-23 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad"
+   ],
+   "url": "arebhk.se"
   },
   {
    "id": "56101",
@@ -6314,24 +6317,6 @@
    "url": "www.goinge-broby.se"
   },
   {
-   "id": "56562",
-   "datum": "2027-04-24",
-   "slutdatum": "2027-04-24",
-   "typ": "Lydnad",
-   "klubb": "Götene Brukshundklubb",
-   "distrikt": "Skaraborg",
-   "status": "opened",
-   "anmalan_start": "2026-10-28 11:08",
-   "anmalan_slut": "2027-04-03 23:59",
-   "klasser": [
-    "Lydnad Startklass",
-    "Lydnadsklass 1",
-    "Lydnad Startklass",
-    "Lydnadsklass 1"
-   ],
-   "url": "http://www.gotenebk.com"
-  },
-  {
    "id": "55666",
    "datum": "2027-04-24",
    "slutdatum": "2027-04-24",
@@ -6909,6 +6894,24 @@
     "Sök lägre klass"
    ],
    "url": "www.goinge-broby.se"
+  },
+  {
+   "id": "56562",
+   "datum": "2027-04-25",
+   "slutdatum": "2027-04-25",
+   "typ": "Lydnad",
+   "klubb": "Götene Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-10-28 11:08",
+   "anmalan_slut": "2027-04-04 23:59",
+   "klasser": [
+    "Lydnad Startklass",
+    "Lydnadsklass 1",
+    "Lydnad Startklass",
+    "Lydnadsklass 1"
+   ],
+   "url": "http://www.gotenebk.com"
   },
   {
    "id": "55667",
