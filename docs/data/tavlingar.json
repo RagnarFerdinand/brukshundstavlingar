@@ -1,37 +1,6 @@
 {
- "uppdaterad": "2026-12-04",
+ "uppdaterad": "2026-12-05",
  "tavlingar": [
-  {
-   "id": "55473",
-   "datum": "2026-12-04",
-   "slutdatum": "2026-12-04",
-   "typ": "Specialsök",
-   "klubb": "Karlstad Brukshundklubb",
-   "distrikt": "Värmland-Dal",
-   "status": "closed",
-   "anmalan_start": "2026-09-07 20:02",
-   "anmalan_slut": "2026-11-13 23:59",
-   "klasser": [
-    "Specialsök klass 2"
-   ],
-   "url": "http://www.karlstadbk.com"
-  },
-  {
-   "id": "55593",
-   "datum": "2026-12-04",
-   "slutdatum": "2026-12-04",
-   "typ": "Rallylydnad",
-   "klubb": "Linköpings Hundungdom",
-   "distrikt": "Östergötland",
-   "status": "closed",
-   "anmalan_start": "2026-09-24 06:20",
-   "anmalan_slut": "2026-11-13 23:59",
-   "klasser": [
-    "Rallylydnad avancerad",
-    "Rallylydnad avancerad"
-   ],
-   "url": "http://linkopingshu.se/"
-  },
   {
    "id": "55395",
    "datum": "2026-12-05",
@@ -344,7 +313,7 @@
    "distrikt": "Skåne",
    "status": "closed",
    "anmalan_start": "",
-   "anmalan_slut": "",
+   "anmalan_slut": "2026-11-21 23:59",
    "klasser": [
     "Lydnad Startklass",
     "Lydnadsklass 1",
@@ -1876,9 +1845,9 @@
    "anmalan_slut": "2027-01-23 23:59",
    "klasser": [
     "Rallylydnad nybörjare",
-    "Rallylydnad nybörjare",
     "Rallylydnad avancerad",
-    "Rallylydnad avancerad"
+    "Rallylydnad avancerad",
+    "Rallylydnad nybörjare"
    ],
    "url": "arebhk.se"
   },
@@ -2555,6 +2524,21 @@
     "Specialsök klass 1"
    ],
    "url": "http://eskilstunabk.se"
+  },
+  {
+   "id": "57042",
+   "datum": "2027-03-07",
+   "slutdatum": "2027-03-07",
+   "typ": "Specialsök",
+   "klubb": "Falkenbergs Brukshundklubb",
+   "distrikt": "Halland",
+   "status": "opened",
+   "anmalan_start": "2026-12-04 07:34",
+   "anmalan_slut": "2027-02-14 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "http://www.falkenbergsbk.se"
   },
   {
    "id": "56180",
@@ -11040,6 +11024,21 @@
     "Rallylydnad fortsättning"
    ],
    "url": "eksjobk.se"
+  },
+  {
+   "id": "57043",
+   "datum": "2027-05-22",
+   "slutdatum": "2027-05-22",
+   "typ": "Specialsök",
+   "klubb": "Falkenbergs Brukshundklubb",
+   "distrikt": "Halland",
+   "status": "opened",
+   "anmalan_start": "2026-12-04 07:35",
+   "anmalan_slut": "2027-05-01 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "http://www.falkenbergsbk.se"
   },
   {
    "id": "56687",
@@ -24742,21 +24741,6 @@
    "url": "http://www.sjobobk.se"
   },
   {
-   "id": "55850",
-   "datum": "2027-11-13",
-   "slutdatum": "2027-11-13",
-   "typ": "Bruks",
-   "klubb": "Svenska Brukshundsklubbens Malmöavd",
-   "distrikt": "Skåne",
-   "status": "opened",
-   "anmalan_start": "2026-10-30 10:18",
-   "anmalan_slut": "2027-10-23 23:59",
-   "klasser": [
-    "Spår elitklass"
-   ],
-   "url": "http://www.sbkmalmo.se/"
-  },
-  {
    "id": "56010",
    "datum": "2027-11-14",
    "slutdatum": "2027-11-14",
@@ -24982,6 +24966,21 @@
     "Rallylydnad fortsättning"
    ],
    "url": "www.sfbk.nu"
+  },
+  {
+   "id": "55850",
+   "datum": "2027-11-21",
+   "slutdatum": "2027-11-21",
+   "typ": "Bruks",
+   "klubb": "Svenska Brukshundsklubbens Malmöavd",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-10-30 10:18",
+   "anmalan_slut": "2027-10-31 23:59",
+   "klasser": [
+    "Spår elitklass"
+   ],
+   "url": "http://www.sbkmalmo.se/"
   },
   {
    "id": "56339",
