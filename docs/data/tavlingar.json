@@ -1,86 +1,6 @@
 {
- "uppdaterad": "2026-12-05",
+ "uppdaterad": "2026-12-06",
  "tavlingar": [
-  {
-   "id": "55395",
-   "datum": "2026-12-05",
-   "slutdatum": "2026-12-05",
-   "typ": "Specialsök",
-   "klubb": "Arboga Brukshundklubb",
-   "distrikt": "Västmanland",
-   "status": "closed",
-   "anmalan_start": "2026-08-24 14:14",
-   "anmalan_slut": "2026-11-14 23:59",
-   "klasser": [
-    "Specialsök klass 1"
-   ],
-   "url": "www.arbogabk.se"
-  },
-  {
-   "id": "57015",
-   "datum": "2026-12-05",
-   "slutdatum": "2026-12-05",
-   "typ": "Specialsök",
-   "klubb": "Burlövs Brukshundklubb",
-   "distrikt": "Skåne",
-   "status": "closed",
-   "anmalan_start": "2026-11-30 01:12",
-   "anmalan_slut": "2026-11-14 23:59",
-   "klasser": [
-    "Specialsök klass 1"
-   ],
-   "url": "http://www.burlovsbk.se"
-  },
-  {
-   "id": "55710",
-   "datum": "2026-12-05",
-   "slutdatum": "2026-12-05",
-   "typ": "Specialsök",
-   "klubb": "Lidingö Brukshundklubb",
-   "distrikt": "Stockholm",
-   "status": "closed",
-   "anmalan_start": "2026-09-29 18:58",
-   "anmalan_slut": "2026-11-14 23:59",
-   "klasser": [
-    "Specialsök klass 3"
-   ],
-   "url": "www.lidingobk.se"
-  },
-  {
-   "id": "55238",
-   "datum": "2026-12-05",
-   "slutdatum": "2026-12-05",
-   "typ": "Rallylydnad",
-   "klubb": "Piteå Hundungdom",
-   "distrikt": "Övre Norrland",
-   "status": "closed",
-   "anmalan_start": "2026-07-09 10:45",
-   "anmalan_slut": "2026-11-14 23:59",
-   "klasser": [
-    "Rallylydnad fortsättning",
-    "Rallylydnad fortsättning",
-    "Rallylydnad avancerad",
-    "Rallylydnad avancerad"
-   ],
-   "url": "www.piteahundungdom.weebly.com"
-  },
-  {
-   "id": "52362",
-   "datum": "2026-12-05",
-   "slutdatum": "2026-12-05",
-   "typ": "Lydnad",
-   "klubb": "Åmåls Brukshundklubb",
-   "distrikt": "Värmland-Dal",
-   "status": "closed",
-   "anmalan_start": "2026-09-12 06:34",
-   "anmalan_slut": "2026-11-14 23:59",
-   "klasser": [
-    "Lydnadsklass 2",
-    "Lydnadsklass 1",
-    "Lydnad Startklass"
-   ],
-   "url": "www.amalsbhk.se"
-  },
   {
    "id": "55294",
    "datum": "2026-12-06",
@@ -653,7 +573,7 @@
    "typ": "Rallylydnad",
    "klubb": "Väsby Brukshundklubb",
    "distrikt": "Uppland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-10-12 18:54",
    "anmalan_slut": "2026-12-05 23:59",
    "klasser": [
@@ -1847,7 +1767,11 @@
     "Rallylydnad nybörjare",
     "Rallylydnad avancerad",
     "Rallylydnad avancerad",
-    "Rallylydnad nybörjare"
+    "Rallylydnad nybörjare",
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
    ],
    "url": "arebhk.se"
   },
