@@ -1,149 +1,6 @@
 {
- "uppdaterad": "2026-12-06",
+ "uppdaterad": "2026-12-07",
  "tavlingar": [
-  {
-   "id": "55294",
-   "datum": "2026-12-06",
-   "slutdatum": "2026-12-06",
-   "typ": "Rallylydnad",
-   "klubb": "Ale Brukshundklubb",
-   "distrikt": "Västra",
-   "status": "closed",
-   "anmalan_start": "2026-07-26 09:20",
-   "anmalan_slut": "2026-11-15 23:59",
-   "klasser": [
-    "Rallylydnad avancerad",
-    "Rallylydnad avancerad",
-    "Rallylydnad mästare",
-    "Rallylydnad mästare"
-   ],
-   "url": "www.alebk.se"
-  },
-  {
-   "id": "52842",
-   "datum": "2026-12-06",
-   "slutdatum": "2026-12-06",
-   "typ": "Lydnad",
-   "klubb": "Bollnäs Brukshundklubb",
-   "distrikt": "Gävleborg",
-   "status": "closed",
-   "anmalan_start": "2025-10-29 13:30",
-   "anmalan_slut": "2026-11-15 23:59",
-   "klasser": [
-    "Lydnad Startklass"
-   ],
-   "url": "http://www.bollnasbrukshundklubb.com"
-  },
-  {
-   "id": "55101",
-   "datum": "2026-12-06",
-   "slutdatum": "2026-12-06",
-   "typ": "Lydnad",
-   "klubb": "Haninge Brukshundklubb",
-   "distrikt": "Sörmland",
-   "status": "closed",
-   "anmalan_start": "2026-06-21 06:24",
-   "anmalan_slut": "2026-11-15 23:59",
-   "klasser": [
-    "Lydnadsklass 1"
-   ],
-   "url": "http://www.haningebk.se"
-  },
-  {
-   "id": "55129",
-   "datum": "2026-12-06",
-   "slutdatum": "2026-12-06",
-   "typ": "Lydnad",
-   "klubb": "Haninge Brukshundklubb",
-   "distrikt": "Sörmland",
-   "status": "closed",
-   "anmalan_start": "2026-06-26 17:13",
-   "anmalan_slut": "2026-11-15 23:59",
-   "klasser": [
-    "Lydnadsklass 1"
-   ],
-   "url": "http://www.haningebk.se"
-  },
-  {
-   "id": "54906",
-   "datum": "2026-12-06",
-   "slutdatum": "2026-12-06",
-   "typ": "Lydnad",
-   "klubb": "Kramfors Brukshundklubb",
-   "distrikt": "Mellannorrland",
-   "status": "closed",
-   "anmalan_start": "2026-05-01 17:10",
-   "anmalan_slut": "2026-11-15 23:59",
-   "klasser": [
-    "Lydnad Startklass",
-    "Lydnadsklass 1",
-    "Lydnadsklass 2",
-    "Lydnadsklass 3"
-   ],
-   "url": "www.kramfors-brukshundklubb.webnode.se"
-  },
-  {
-   "id": "56248",
-   "datum": "2026-12-06",
-   "slutdatum": "2026-12-06",
-   "typ": "Specialsök",
-   "klubb": "Lilla Edets Brukshundklubb",
-   "distrikt": "Västra",
-   "status": "closed",
-   "anmalan_start": "2026-10-20 12:39",
-   "anmalan_slut": "2026-11-15 23:59",
-   "klasser": [
-    "Specialsök klass 3"
-   ],
-   "url": "www.lebhk.se"
-  },
-  {
-   "id": "56860",
-   "datum": "2026-12-06",
-   "slutdatum": "2026-12-06",
-   "typ": "Specialsök",
-   "klubb": "Motala Brukshundklubb",
-   "distrikt": "Östergötland",
-   "status": "closed",
-   "anmalan_start": "2026-11-07 08:45",
-   "anmalan_slut": "2026-11-15 23:59",
-   "klasser": [
-    "Specialsök klass 1"
-   ],
-   "url": "http://www.motalabrukshundklubb.se"
-  },
-  {
-   "id": "55720",
-   "datum": "2026-12-06",
-   "slutdatum": "2026-12-06",
-   "typ": "Mentalbeskrivning (MH)",
-   "klubb": "Schäferhundklubben Romelanda",
-   "distrikt": "Schäfer Västra",
-   "status": "closed",
-   "anmalan_start": "",
-   "anmalan_slut": "",
-   "klasser": [
-    "Mentalbeskrivning (MH)",
-    "Mentalbeskrivning (MH)"
-   ],
-   "url": ""
-  },
-  {
-   "id": "53053",
-   "datum": "2026-12-06",
-   "slutdatum": "2026-12-06",
-   "typ": "Lydnad",
-   "klubb": "Ulricehamns Brukshundklubb",
-   "distrikt": "Västra",
-   "status": "closed",
-   "anmalan_start": "2025-11-02 10:14",
-   "anmalan_slut": "2026-11-15 23:59",
-   "klasser": [
-    "Lydnad Startklass",
-    "Lydnadsklass 1"
-   ],
-   "url": "http://www.ulricehamnsbk.se"
-  },
   {
    "id": "55962",
    "datum": "2026-12-09",
@@ -591,7 +448,7 @@
    "typ": "Specialsök",
    "klubb": "Botkyrka Brukshundklubb",
    "distrikt": "Sörmland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-05-05 05:45",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -607,7 +464,7 @@
    "typ": "Rallylydnad",
    "klubb": "Gävle Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-05-02 18:46",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -623,7 +480,7 @@
    "typ": "Rallylydnad",
    "klubb": "Härnösand Brukshundklubb",
    "distrikt": "Mellannorrland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-10-27 12:21",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -639,7 +496,7 @@
    "typ": "Rallylydnad",
    "klubb": "Luleå Brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-10-29 16:37",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -655,7 +512,7 @@
    "typ": "Rallylydnad",
    "klubb": "Ulricehamns Brukshundklubb",
    "distrikt": "Västra",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-08-30 09:30",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -673,7 +530,7 @@
    "typ": "Specialsök",
    "klubb": "Uppsala Brukshundklubb",
    "distrikt": "Uppland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-11-20 21:10",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -1218,6 +1075,22 @@
    "url": "http://www.ahusbk.se"
   },
   {
+   "id": "57011",
+   "datum": "2027-01-22",
+   "slutdatum": "2027-01-22",
+   "typ": "Rallylydnad",
+   "klubb": "Borlänge Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 06:41",
+   "anmalan_slut": "2027-01-01 23:59",
+   "klasser": [
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning"
+   ],
+   "url": "Borlangebk.se"
+  },
+  {
    "id": "55069",
    "datum": "2027-01-23",
    "slutdatum": "2027-01-23",
@@ -1670,6 +1543,24 @@
    "url": "www.g-fbk.se"
   },
   {
+   "id": "57013",
+   "datum": "2027-02-13",
+   "slutdatum": "2027-02-13",
+   "typ": "Rallylydnad",
+   "klubb": "Borlänge Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 06:41",
+   "anmalan_slut": "2027-01-23 23:59",
+   "klasser": [
+    "Rallylydnad mästare",
+    "Rallylydnad mästare",
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning"
+   ],
+   "url": "Borlangebk.se"
+  },
+  {
    "id": "56701",
    "datum": "2027-02-13",
    "slutdatum": "2027-02-13",
@@ -2101,7 +1992,7 @@
    "typ": "Rallylydnad",
    "klubb": "Hudiksvalls Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-10-30 18:02",
    "anmalan_slut": "2027-02-06 23:59",
    "klasser": [
@@ -2637,6 +2528,22 @@
     "Rallylydnad nybörjare"
    ],
    "url": "www.g-fbk.se"
+  },
+  {
+   "id": "57014",
+   "datum": "2027-03-11",
+   "slutdatum": "2027-03-11",
+   "typ": "Rallylydnad",
+   "klubb": "Borlänge Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 06:41",
+   "anmalan_slut": "2027-02-18 23:59",
+   "klasser": [
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad"
+   ],
+   "url": "Borlangebk.se"
   },
   {
    "id": "55729",
@@ -7062,7 +6969,7 @@
    "typ": "Exteriörbeskrivning",
    "klubb": "Schäferhundklubben Jönköping",
    "distrikt": "Schäfer Småland",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-10-25 07:39",
    "anmalan_slut": "2027-04-04 23:59",
    "klasser": [
