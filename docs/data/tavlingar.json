@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07",
+ "uppdaterad": "2026-12-08",
  "tavlingar": [
   {
    "id": "55962",
@@ -464,7 +464,7 @@
    "typ": "Rallylydnad",
    "klubb": "Gävle Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "closed",
+   "status": "late",
    "anmalan_start": "2026-05-02 18:46",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -496,7 +496,7 @@
    "typ": "Rallylydnad",
    "klubb": "Luleå Brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "closed",
+   "status": "late",
    "anmalan_start": "2026-10-29 16:37",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -1073,6 +1073,22 @@
     "Specialsök klass 2"
    ],
    "url": "http://www.ahusbk.se"
+  },
+  {
+   "id": "57052",
+   "datum": "2027-01-20",
+   "slutdatum": "2027-01-20",
+   "typ": "Rallylydnad",
+   "klubb": "Borlänge Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-08 08:33",
+   "anmalan_slut": "2026-12-30 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare"
+   ],
+   "url": "Borlangebk.se"
   },
   {
    "id": "57011",
@@ -1922,6 +1938,21 @@
    "url": "http://www.haningebk.se"
   },
   {
+   "id": "57051",
+   "datum": "2027-02-21",
+   "slutdatum": "2027-02-21",
+   "typ": "Specialsök",
+   "klubb": "Nedansiljans Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 19:45",
+   "anmalan_slut": "2027-01-31 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "http://www.nedansiljansbk.se"
+  },
+  {
    "id": "56138",
    "datum": "2027-02-21",
    "slutdatum": "2027-02-21",
@@ -1992,7 +2023,7 @@
    "typ": "Rallylydnad",
    "klubb": "Hudiksvalls Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "published",
+   "status": "opened",
    "anmalan_start": "2026-10-30 18:02",
    "anmalan_slut": "2027-02-06 23:59",
    "klasser": [
@@ -2725,6 +2756,22 @@
    "url": "http://www.ubhk.se"
   },
   {
+   "id": "57038",
+   "datum": "2027-03-20",
+   "slutdatum": "2027-03-20",
+   "typ": "Rallylydnad",
+   "klubb": "Jokkmokk Brukshundklubb",
+   "distrikt": "Övre Norrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 19:12",
+   "anmalan_slut": "2027-02-27 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad avancerad"
+   ],
+   "url": "http://www.jokkmokksbhk.se"
+  },
+  {
    "id": "55074",
    "datum": "2027-03-20",
    "slutdatum": "2027-03-20",
@@ -3002,6 +3049,22 @@
     "Lydnadsklass 1"
    ],
    "url": "www.amalsbhk.se"
+  },
+  {
+   "id": "57039",
+   "datum": "2027-03-21",
+   "slutdatum": "2027-03-21",
+   "typ": "Rallylydnad",
+   "klubb": "Jokkmokk Brukshundklubb",
+   "distrikt": "Övre Norrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 19:12",
+   "anmalan_slut": "2027-02-28 23:59",
+   "klasser": [
+    "Rallylydnad fortsättning",
+    "Rallylydnad mästare"
+   ],
+   "url": "http://www.jokkmokksbhk.se"
   },
   {
    "id": "56673",
@@ -5422,6 +5485,22 @@
    "url": "http://www.vaxjobk.se"
   },
   {
+   "id": "56310",
+   "datum": "2027-04-17",
+   "slutdatum": "2027-04-17",
+   "typ": "Rallylydnad",
+   "klubb": "Växjö Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 21:29",
+   "anmalan_slut": "2027-03-27 23:59",
+   "klasser": [
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "http://www.vaxjobk.se"
+  },
+  {
    "id": "56259",
    "datum": "2027-04-17",
    "slutdatum": "2027-04-17",
@@ -6008,7 +6087,7 @@
    "typ": "Rallylydnad",
    "klubb": "Skellefteå Brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "published",
+   "status": "opened",
    "anmalan_start": "2026-11-01 17:21",
    "anmalan_slut": "2027-04-02 23:59",
    "klasser": [
@@ -8074,6 +8153,21 @@
     "Rallylydnad nybörjare"
    ],
    "url": "http://www.salabrukshundklubb.hundpoolen.nu"
+  },
+  {
+   "id": "57050",
+   "datum": "2027-05-02",
+   "slutdatum": "2027-05-02",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Skutskärs Brukshundklubb",
+   "distrikt": "Gävleborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 18:51",
+   "anmalan_slut": "2027-04-11 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.skutskarsbrukshund.com"
   },
   {
    "id": "56575",
@@ -10402,7 +10496,7 @@
    "typ": "Rallylydnad",
    "klubb": "Mälarö Brukshundklubb",
    "distrikt": "Stockholm",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-10-12 08:32",
    "anmalan_slut": "2027-04-25 23:59",
    "klasser": [
@@ -10918,6 +11012,21 @@
     "Spår elitklass"
    ],
    "url": ""
+  },
+  {
+   "id": "57049",
+   "datum": "2027-05-22",
+   "slutdatum": "2027-05-22",
+   "typ": "Specialsök",
+   "klubb": "Hudiksvalls Brukshundklubb",
+   "distrikt": "Gävleborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 17:26",
+   "anmalan_slut": "2027-05-01 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "http://www.hudiksvallsbrukshundklubb.se"
   },
   {
    "id": "56556",
@@ -13838,6 +13947,24 @@
    "url": "http://www.sbkolofstrom.se"
   },
   {
+   "id": "56037",
+   "datum": "2027-06-06",
+   "slutdatum": "2027-06-06",
+   "typ": "Rallylydnad",
+   "klubb": "Saxnäs Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 21:31",
+   "anmalan_slut": "2027-05-16 23:59",
+   "klasser": [
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "http://www.saxnasbhk.se"
+  },
+  {
    "id": "56775",
    "datum": "2027-06-06",
    "slutdatum": "2027-06-06",
@@ -14232,6 +14359,26 @@
    "url": "www.forserumsbk.se"
   },
   {
+   "id": "56778",
+   "datum": "2027-06-12",
+   "slutdatum": "2027-06-12",
+   "typ": "Rallylydnad",
+   "klubb": "Jönköpings Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 21:31",
+   "anmalan_slut": "2027-05-22 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare",
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning"
+   ],
+   "url": "http://www.jbhk.se"
+  },
+  {
    "id": "56475",
    "datum": "2027-06-12",
    "slutdatum": "2027-06-12",
@@ -14589,6 +14736,26 @@
     "Spår högre klass"
    ],
    "url": "http://www.hebybk.se"
+  },
+  {
+   "id": "56779",
+   "datum": "2027-06-13",
+   "slutdatum": "2027-06-13",
+   "typ": "Rallylydnad",
+   "klubb": "Jönköpings Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 21:31",
+   "anmalan_slut": "2027-05-23 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "http://www.jbhk.se"
   },
   {
    "id": "56425",
@@ -17408,6 +17575,24 @@
    "url": "www.mjolbybk.se"
   },
   {
+   "id": "56412",
+   "datum": "2027-08-14",
+   "slutdatum": "2027-08-14",
+   "typ": "Rallylydnad",
+   "klubb": "Mönsterås Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 21:30",
+   "anmalan_slut": "2027-07-24 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning"
+   ],
+   "url": "www.monsterasbk.se"
+  },
+  {
    "id": "56416",
    "datum": "2027-08-14",
    "slutdatum": "2027-08-14",
@@ -17636,6 +17821,24 @@
     "Lydnadsklass 1"
    ],
    "url": "http://ljungbybrukshundklubb.se"
+  },
+  {
+   "id": "56413",
+   "datum": "2027-08-15",
+   "slutdatum": "2027-08-15",
+   "typ": "Rallylydnad",
+   "klubb": "Mönsterås Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-07 21:29",
+   "anmalan_slut": "2027-07-25 23:59",
+   "klasser": [
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "www.monsterasbk.se"
   },
   {
    "id": "55035",
