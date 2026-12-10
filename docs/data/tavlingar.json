@@ -1,38 +1,6 @@
 {
- "uppdaterad": "2026-12-09",
+ "uppdaterad": "2026-12-10",
  "tavlingar": [
-  {
-   "id": "55962",
-   "datum": "2026-12-09",
-   "slutdatum": "2026-12-09",
-   "typ": "Rallylydnad",
-   "klubb": "Kalix Kennelklubb",
-   "distrikt": "Övre Norrland",
-   "status": "closed",
-   "anmalan_start": "2026-10-13 15:30",
-   "anmalan_slut": "2026-11-18 23:59",
-   "klasser": [
-    "Rallylydnad nybörjare",
-    "Rallylydnad fortsättning",
-    "Rallylydnad fortsättning"
-   ],
-   "url": "http://www.kalixkennelklubb.se"
-  },
-  {
-   "id": "56814",
-   "datum": "2026-12-09",
-   "slutdatum": "2026-12-09",
-   "typ": "Specialsök",
-   "klubb": "Orust Brukshundklubb",
-   "distrikt": "Västra",
-   "status": "closed",
-   "anmalan_start": "2026-11-03 20:33",
-   "anmalan_slut": "2026-11-18 23:59",
-   "klasser": [
-    "Specialsök klass 2"
-   ],
-   "url": "www.orustbrukshundklubb.se"
-  },
   {
    "id": "55600",
    "datum": "2026-12-10",
@@ -2064,6 +2032,21 @@
    "url": "www.orustbrukshundklubb.se"
   },
   {
+   "id": "57076",
+   "datum": "2027-02-27",
+   "slutdatum": "2027-02-27",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Sjöbo Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 16:36",
+   "anmalan_slut": "2027-02-06 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.sjobobk.se"
+  },
+  {
    "id": "55950",
    "datum": "2027-02-27",
    "slutdatum": "2027-02-27",
@@ -3213,6 +3196,21 @@
    "url": "www.ronnebybrukshundklubb.se"
   },
   {
+   "id": "57077",
+   "datum": "2027-03-21",
+   "slutdatum": "2027-03-21",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Sjöbo Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 16:41",
+   "anmalan_slut": "2027-02-28 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.sjobobk.se"
+  },
+  {
    "id": "56273",
    "datum": "2027-03-21",
    "slutdatum": "2027-03-21",
@@ -3783,6 +3781,21 @@
     "IGP-3"
    ],
    "url": "http://www.skhabo.se"
+  },
+  {
+   "id": "57068",
+   "datum": "2027-04-03",
+   "slutdatum": "2027-04-03",
+   "typ": "Mentaltest (MT)",
+   "klubb": "Schäferhundklubben Höglandet",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 08:31",
+   "anmalan_slut": "2027-03-13 23:59",
+   "klasser": [
+    "Mentaltest (MT)"
+   ],
+   "url": ""
   },
   {
    "id": "57055",
@@ -5444,6 +5457,21 @@
     "Mentalbeskrivning (MH)"
    ],
    "url": "sklisterby.se"
+  },
+  {
+   "id": "57078",
+   "datum": "2027-04-17",
+   "slutdatum": "2027-04-17",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Sjöbo Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 16:42",
+   "anmalan_slut": "2027-03-27 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.sjobobk.se"
   },
   {
    "id": "56627",
@@ -11177,7 +11205,7 @@
    "typ": "Rallylydnad",
    "klubb": "Häverö Bk",
    "distrikt": "Uppland",
-   "status": "published",
+   "status": "opened",
    "anmalan_start": "2026-10-28 07:53",
    "anmalan_slut": "2027-05-01 23:59",
    "klasser": [
@@ -11437,6 +11465,21 @@
     "Mentalbeskrivning (MH)"
    ],
    "url": ""
+  },
+  {
+   "id": "57079",
+   "datum": "2027-05-22",
+   "slutdatum": "2027-05-22",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Sjöbo Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 16:44",
+   "anmalan_slut": "2027-05-01 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.sjobobk.se"
   },
   {
    "id": "56610",
@@ -11754,7 +11797,7 @@
    "typ": "Rallylydnad",
    "klubb": "Häverö Bk",
    "distrikt": "Uppland",
-   "status": "published",
+   "status": "opened",
    "anmalan_start": "2026-10-28 07:51",
    "anmalan_slut": "2027-05-02 23:59",
    "klasser": [
@@ -13030,6 +13073,21 @@
    "url": "http://skeabk.se/"
   },
   {
+   "id": "57073",
+   "datum": "2027-05-30",
+   "slutdatum": "2027-05-30",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Skutskärs Brukshundklubb",
+   "distrikt": "Gävleborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 14:13",
+   "anmalan_slut": "2027-05-09 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.skutskarsbrukshund.com"
+  },
+  {
    "id": "56767",
    "datum": "2027-05-30",
    "slutdatum": "2027-05-30",
@@ -13745,6 +13803,22 @@
    "url": "http://www.skhabo.se"
   },
   {
+   "id": "57069",
+   "datum": "2027-06-05",
+   "slutdatum": "2027-06-05",
+   "typ": "Mentaltest (MT)",
+   "klubb": "Schäferhundklubben Höglandet",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 08:37",
+   "anmalan_slut": "2027-05-15 23:59",
+   "klasser": [
+    "Mentaltest (MT)",
+    "Mentaltest (MT)"
+   ],
+   "url": ""
+  },
+  {
    "id": "56457",
    "datum": "2027-06-05",
    "slutdatum": "2027-06-05",
@@ -14210,6 +14284,21 @@
     "Rallylydnad mästare"
    ],
    "url": "http://www.saxnasbhk.se"
+  },
+  {
+   "id": "57080",
+   "datum": "2027-06-06",
+   "slutdatum": "2027-06-06",
+   "typ": "Mentaltest (MT)",
+   "klubb": "Sjöbo Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 16:45",
+   "anmalan_slut": "2027-05-16 23:59",
+   "klasser": [
+    "Mentaltest (MT)"
+   ],
+   "url": "http://www.sjobobk.se"
   },
   {
    "id": "56775",
@@ -15675,6 +15764,21 @@
     "Sök appellklass"
    ],
    "url": "http://skeabk.se/"
+  },
+  {
+   "id": "57074",
+   "datum": "2027-06-19",
+   "slutdatum": "2027-06-19",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Skutskärs Brukshundklubb",
+   "distrikt": "Gävleborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 14:27",
+   "anmalan_slut": "2027-05-29 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.skutskarsbrukshund.com"
   },
   {
    "id": "56409",
@@ -18990,6 +19094,21 @@
    "url": "http://www.sbkolofstrom.se"
   },
   {
+   "id": "57070",
+   "datum": "2027-08-28",
+   "slutdatum": "2027-08-28",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Schäferhundklubben Höglandet",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 08:40",
+   "anmalan_slut": "2027-08-07 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": ""
+  },
+  {
    "id": "56379",
    "datum": "2027-08-28",
    "slutdatum": "2027-08-28",
@@ -19003,6 +19122,21 @@
     "Mentalbeskrivning (MH)"
    ],
    "url": ""
+  },
+  {
+   "id": "57075",
+   "datum": "2027-08-28",
+   "slutdatum": "2027-08-28",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Skutskärs Brukshundklubb",
+   "distrikt": "Gävleborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 14:28",
+   "anmalan_slut": "2027-08-07 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.skutskarsbrukshund.com"
   },
   {
    "id": "56995",
@@ -23723,6 +23857,21 @@
     "Rallylydnad avancerad"
    ],
    "url": "www.orustbrukshundklubb.se"
+  },
+  {
+   "id": "57072",
+   "datum": "2027-10-16",
+   "slutdatum": "2027-10-16",
+   "typ": "Mentaltest (MT)",
+   "klubb": "Schäferhundklubben Höglandet",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-10 08:45",
+   "anmalan_slut": "2027-09-25 23:59",
+   "klasser": [
+    "Mentaltest (MT)"
+   ],
+   "url": ""
   },
   {
    "id": "56880",
