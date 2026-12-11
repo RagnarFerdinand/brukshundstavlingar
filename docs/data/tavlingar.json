@@ -1,23 +1,6 @@
 {
- "uppdaterad": "2026-12-10",
+ "uppdaterad": "2026-12-11",
  "tavlingar": [
-  {
-   "id": "55600",
-   "datum": "2026-12-10",
-   "slutdatum": "2026-12-10",
-   "typ": "Rallylydnad",
-   "klubb": "Curly Coated Retriever Klubben",
-   "distrikt": "Rasklubb",
-   "status": "closed",
-   "anmalan_start": "2026-09-23 14:59",
-   "anmalan_slut": "2026-11-19 23:59",
-   "klasser": [
-    "Rallylydnad avancerad",
-    "Rallylydnad avancerad",
-    "Rallylydnad avancerad"
-   ],
-   "url": "curlycoated.se"
-  },
   {
    "id": "56254",
    "datum": "2026-12-12",
@@ -108,7 +91,7 @@
    "typ": "Exteriörbeskrivning",
    "klubb": "Schäferhundklubben Jönköping",
    "distrikt": "Schäfer Småland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-11-11 16:33",
    "anmalan_slut": "2026-11-21 23:59",
    "klasser": [
@@ -513,7 +496,7 @@
    "typ": "Rallylydnad",
    "klubb": "SBK:s Göteborgsavdelning",
    "distrikt": "Västra",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-08-20 09:59",
    "anmalan_slut": "2026-12-10 23:59",
    "klasser": [
@@ -528,7 +511,7 @@
    "typ": "Specialsök",
    "klubb": "SBK:s Göteborgsavdelning",
    "distrikt": "Västra",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-09-30 05:26",
    "anmalan_slut": "2026-12-10 23:59",
    "klasser": [
@@ -16882,6 +16865,21 @@
    "url": ""
   },
   {
+   "id": "57032",
+   "datum": "2027-07-17",
+   "slutdatum": "2027-07-17",
+   "typ": "IGP",
+   "klubb": "Svenska Riesenschnauzerklubben",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-11 08:58",
+   "anmalan_slut": "2027-06-26 23:59",
+   "klasser": [
+    "IGP-3"
+   ],
+   "url": "www.srsk.se"
+  },
+  {
    "id": "55925",
    "datum": "2027-07-17",
    "slutdatum": "2027-07-17",
@@ -16997,6 +16995,21 @@
     "Mentalbeskrivning (MH)"
    ],
    "url": ""
+  },
+  {
+   "id": "57033",
+   "datum": "2027-07-18",
+   "slutdatum": "2027-07-18",
+   "typ": "IGP",
+   "klubb": "Svenska Riesenschnauzerklubben",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-11 08:58",
+   "anmalan_slut": "2027-06-27 23:59",
+   "klasser": [
+    "IFH 3 "
+   ],
+   "url": "www.srsk.se"
   },
   {
    "id": "54825",
@@ -22210,6 +22223,23 @@
    "url": "http://www.skhabo.se"
   },
   {
+   "id": "57071",
+   "datum": "2027-09-25",
+   "slutdatum": "2027-09-25",
+   "typ": "IGP",
+   "klubb": "Schäferhundklubben Höglandet",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-11 08:58",
+   "anmalan_slut": "2027-09-04 23:59",
+   "klasser": [
+    "BH/VT",
+    "IGP-1",
+    "BSL Klass 1"
+   ],
+   "url": ""
+  },
+  {
    "id": "55884",
    "datum": "2027-09-25",
    "slutdatum": "2027-09-25",
@@ -22273,6 +22303,21 @@
     "Spår lägre klass",
     "Spår högre klass",
     "Spår elitklass"
+   ],
+   "url": ""
+  },
+  {
+   "id": "56959",
+   "datum": "2027-09-25",
+   "slutdatum": "2027-09-25",
+   "typ": "Bruks",
+   "klubb": "Svenska hovawartklubben",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-11 08:58",
+   "anmalan_slut": "2027-09-04 23:59",
+   "klasser": [
+    "Spår appellklass"
    ],
    "url": ""
   },
