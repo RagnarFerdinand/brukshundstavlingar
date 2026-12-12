@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11",
+ "uppdaterad": "2026-12-12",
  "tavlingar": [
   {
    "id": "56254",
@@ -526,7 +526,7 @@
    "typ": "Specialsök",
    "klubb": "Motala Brukshundklubb",
    "distrikt": "Östergötland",
-   "status": "opened",
+   "status": "late",
    "anmalan_start": "2026-09-02 05:57",
    "anmalan_slut": "2026-12-11 23:59",
    "klasser": [
@@ -5268,6 +5268,21 @@
     "Lydnad Startklass"
    ],
    "url": "http://www.hassleholmbrukshundklubb.se/"
+  },
+  {
+   "id": "57087",
+   "datum": "2027-04-17",
+   "slutdatum": "2027-04-17",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Karlskrona Brukshundklubb",
+   "distrikt": "Blekinge",
+   "status": "opened",
+   "anmalan_start": "2026-12-12 17:02",
+   "anmalan_slut": "2027-03-27 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.karlskronabk.se"
   },
   {
    "id": "56318",
@@ -19107,6 +19122,29 @@
    "url": "http://www.sbkolofstrom.se"
   },
   {
+   "id": "57081",
+   "datum": "2027-08-28",
+   "slutdatum": "2027-08-28",
+   "typ": "Mondioring",
+   "klubb": "Rasklubben för Belgiska Vallhundar",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-12 17:57",
+   "anmalan_slut": "2027-08-07 23:59",
+   "klasser": [
+    "MR1",
+    "MR2",
+    "MR3",
+    "MRL1",
+    "MRL2",
+    "MRL3",
+    "MRLH1",
+    "MRLH2",
+    "MRLH3"
+   ],
+   "url": "www.afbv.se"
+  },
+  {
    "id": "57070",
    "datum": "2027-08-28",
    "slutdatum": "2027-08-28",
@@ -19330,6 +19368,26 @@
     "Rallylydnad avancerad"
    ],
    "url": "http://www.mbhk.se"
+  },
+  {
+   "id": "57082",
+   "datum": "2027-08-29",
+   "slutdatum": "2027-08-29",
+   "typ": "Mondioring",
+   "klubb": "Rasklubben för Belgiska Vallhundar",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-12 17:57",
+   "anmalan_slut": "2027-08-08 23:59",
+   "klasser": [
+    "MR1",
+    "MR2",
+    "MRL1",
+    "MRL2",
+    "MRLH1",
+    "MRLH2"
+   ],
+   "url": "www.afbv.se"
   },
   {
    "id": "55589",
