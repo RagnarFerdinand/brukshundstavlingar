@@ -1,166 +1,6 @@
 {
- "uppdaterad": "2026-12-12",
+ "uppdaterad": "2026-12-13",
  "tavlingar": [
-  {
-   "id": "56254",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Specialsök",
-   "klubb": "Alingsås Brukshundklubb",
-   "distrikt": "Västra",
-   "status": "closed",
-   "anmalan_start": "2026-10-20 15:26",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Specialsök klass 2"
-   ],
-   "url": "www.alingsasbhk.se"
-  },
-  {
-   "id": "55566",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Specialsök",
-   "klubb": "Bodens Brukshundklubb",
-   "distrikt": "Övre Norrland",
-   "status": "closed",
-   "anmalan_start": "2026-09-20 14:09",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Specialsök klass 1",
-    "Specialsök klass 2"
-   ],
-   "url": "http://www.bodensbrukshundklubb.se/"
-  },
-  {
-   "id": "53090",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Lydnad",
-   "klubb": "Höganäs Brukshundklubb",
-   "distrikt": "Skåne",
-   "status": "closed",
-   "anmalan_start": "",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Lydnad Startklass",
-    "Lydnadsklass 1",
-    "Lydnadsklass 2",
-    "Lydnad Startklass"
-   ],
-   "url": "http://hoganas-bk.se"
-  },
-  {
-   "id": "52176",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Lydnad",
-   "klubb": "Kalmar Brukshundklubb",
-   "distrikt": "Småland",
-   "status": "closed",
-   "anmalan_start": "2025-11-10 17:38",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Lydnad Startklass",
-    "Lydnadsklass 1",
-    "Lydnadsklass 3",
-    "Lydnadsklass 2"
-   ],
-   "url": "http://www.kalmarbk.com"
-  },
-  {
-   "id": "56784",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Lydnad",
-   "klubb": "Piteå Hundungdom",
-   "distrikt": "Övre Norrland",
-   "status": "closed",
-   "anmalan_start": "2026-11-04 12:21",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Lydnad Startklass",
-    "Lydnad Startklass"
-   ],
-   "url": "www.piteahundungdom.weebly.com"
-  },
-  {
-   "id": "56927",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Exteriörbeskrivning",
-   "klubb": "Schäferhundklubben Jönköping",
-   "distrikt": "Schäfer Småland",
-   "status": "closed",
-   "anmalan_start": "2026-11-11 16:33",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Exteriörbeskrivning"
-   ],
-   "url": ""
-  },
-  {
-   "id": "56855",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Mentalbeskrivning (MH)",
-   "klubb": "Schäferhundklubben Romelanda",
-   "distrikt": "Schäfer Västra",
-   "status": "closed",
-   "anmalan_start": "2026-11-06 11:36",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Mentalbeskrivning (MH)"
-   ],
-   "url": ""
-  },
-  {
-   "id": "56561",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Specialsök",
-   "klubb": "Söderhamns Brukshundklubb",
-   "distrikt": "Gävleborg",
-   "status": "closed",
-   "anmalan_start": "2026-10-28 09:13",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Specialsök klass 1"
-   ],
-   "url": "http://www.soderhamnsbrukshundklubb.se/"
-  },
-  {
-   "id": "56422",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Specialsök",
-   "klubb": "Timrå Brukshundklubb",
-   "distrikt": "Mellannorrland",
-   "status": "closed",
-   "anmalan_start": "2026-10-24 15:40",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Specialsök klass 1",
-    "Specialsök klass 2"
-   ],
-   "url": "http://www.timrabhk.com"
-  },
-  {
-   "id": "56453",
-   "datum": "2026-12-12",
-   "slutdatum": "2026-12-12",
-   "typ": "Specialsök",
-   "klubb": "Åhus Brukshundklubb",
-   "distrikt": "Skåne",
-   "status": "closed",
-   "anmalan_start": "2026-10-26 02:12",
-   "anmalan_slut": "2026-11-21 23:59",
-   "klasser": [
-    "Specialsök klass 3",
-    "Specialsök klass 2"
-   ],
-   "url": "http://www.ahusbk.se"
-  },
   {
    "id": "56589",
    "datum": "2026-12-13",
@@ -526,7 +366,7 @@
    "typ": "Specialsök",
    "klubb": "Motala Brukshundklubb",
    "distrikt": "Östergötland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-09-02 05:57",
    "anmalan_slut": "2026-12-11 23:59",
    "klasser": [
@@ -541,7 +381,7 @@
    "typ": "Specialsök",
    "klubb": "Kiruna brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-10-03 08:37",
    "anmalan_slut": "2026-12-12 23:59",
    "klasser": [
@@ -557,7 +397,7 @@
    "typ": "Specialsök",
    "klubb": "Kiruna brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-10-03 08:38",
    "anmalan_slut": "2026-12-12 23:59",
    "klasser": [
@@ -572,7 +412,7 @@
    "typ": "Specialsök",
    "klubb": "Linköpings Brukshundklubb",
    "distrikt": "Östergötland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-09-02 05:53",
    "anmalan_slut": "2026-12-12 23:59",
    "klasser": [
@@ -587,7 +427,7 @@
    "typ": "Rallylydnad",
    "klubb": "Tierps Brukshundklubb",
    "distrikt": "Uppland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-10-29 07:18",
    "anmalan_slut": "2026-12-12 23:59",
    "klasser": [
@@ -3081,6 +2921,21 @@
     "Lydnadsklass 1"
    ],
    "url": "www.amalsbhk.se"
+  },
+  {
+   "id": "57094",
+   "datum": "2027-03-21",
+   "slutdatum": "2027-03-21",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Götene Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-13 17:29",
+   "anmalan_slut": "2027-02-28 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.gotenebk.com"
   },
   {
    "id": "57039",
@@ -10871,6 +10726,21 @@
    "url": "Borlangebk.se"
   },
   {
+   "id": "57089",
+   "datum": "2027-05-19",
+   "slutdatum": "2027-05-19",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Karlskrona Brukshundklubb",
+   "distrikt": "Blekinge",
+   "status": "opened",
+   "anmalan_start": "2026-12-13 09:58",
+   "anmalan_slut": "2027-04-28 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.karlskronabk.se"
+  },
+  {
    "id": "56757",
    "datum": "2027-05-19",
    "slutdatum": "2027-05-19",
@@ -10901,6 +10771,21 @@
     "Rallylydnad avancerad"
    ],
    "url": "www.alingsasbhk.se"
+  },
+  {
+   "id": "57090",
+   "datum": "2027-05-20",
+   "slutdatum": "2027-05-20",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Karlskrona Brukshundklubb",
+   "distrikt": "Blekinge",
+   "status": "opened",
+   "anmalan_start": "2026-12-13 10:00",
+   "anmalan_slut": "2027-04-29 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.karlskronabk.se"
   },
   {
    "id": "56920",
@@ -17112,6 +16997,21 @@
    "url": "http://www.gotenebk.com"
   },
   {
+   "id": "57091",
+   "datum": "2027-07-25",
+   "slutdatum": "2027-07-25",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Karlskrona Brukshundklubb",
+   "distrikt": "Blekinge",
+   "status": "opened",
+   "anmalan_start": "2026-12-13 10:02",
+   "anmalan_slut": "2027-07-04 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.karlskronabk.se"
+  },
+  {
    "id": "55786",
    "datum": "2027-07-25",
    "slutdatum": "2027-07-25",
@@ -19337,6 +19237,21 @@
    "url": "www.jarvsobhk.com"
   },
   {
+   "id": "57092",
+   "datum": "2027-08-29",
+   "slutdatum": "2027-08-29",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Karlskrona Brukshundklubb",
+   "distrikt": "Blekinge",
+   "status": "opened",
+   "anmalan_start": "2026-12-13 10:04",
+   "anmalan_slut": "2027-08-08 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.karlskronabk.se"
+  },
+  {
    "id": "56895",
    "datum": "2027-08-29",
    "slutdatum": "2027-08-29",
@@ -19430,11 +19345,12 @@
    "klubb": "Säffle Brukshundklubb",
    "distrikt": "Värmland-Dal",
    "status": "opened",
-   "anmalan_start": "2026-10-07 15:13",
-   "anmalan_slut": "2027-08-08 23:59",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
     "Spår lägre klass",
-    "Spår högre klass"
+    "Spår högre klass",
+    "Spår elitklass"
    ],
    "url": "www.safflebrukshundklubb.se"
   },
@@ -23153,6 +23069,21 @@
     "Sök appellklass"
    ],
    "url": "www.karlshamnsbk.nu"
+  },
+  {
+   "id": "57093",
+   "datum": "2027-10-03",
+   "slutdatum": "2027-10-03",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Karlskrona Brukshundklubb",
+   "distrikt": "Blekinge",
+   "status": "opened",
+   "anmalan_start": "2026-12-13 10:06",
+   "anmalan_slut": "2027-09-12 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.karlskronabk.se"
   },
   {
    "id": "55894",
