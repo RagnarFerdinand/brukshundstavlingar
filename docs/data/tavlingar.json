@@ -1,22 +1,6 @@
 {
- "uppdaterad": "2026-12-14",
+ "uppdaterad": "2026-12-15",
  "tavlingar": [
-  {
-   "id": "56912",
-   "datum": "2026-12-14",
-   "slutdatum": "2026-12-14",
-   "typ": "Specialsök",
-   "klubb": "Fagersta Brukshundklubb",
-   "distrikt": "Västmanland",
-   "status": "closed",
-   "anmalan_start": "2026-11-10 13:51",
-   "anmalan_slut": "2026-11-23 23:59",
-   "klasser": [
-    "Specialsök klass 2",
-    "Specialsök klass 1"
-   ],
-   "url": "http://www.fagerstabk.com"
-  },
   {
    "id": "56421",
    "datum": "2026-12-17",
@@ -55,7 +39,7 @@
    "typ": "Rallylydnad",
    "klubb": "Piteå Hundungdom",
    "distrikt": "Övre Norrland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-11-25 16:15",
    "anmalan_slut": "2026-11-26 23:59",
    "klasser": [
@@ -382,7 +366,7 @@
    "typ": "Lydnad",
    "klubb": "Gävle Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-10-30 09:53",
    "anmalan_slut": "2026-12-14 23:59",
    "klasser": [
@@ -1191,6 +1175,21 @@
     "Specialsök klass 1"
    ],
    "url": "www.osby-brukshundklubb.se"
+  },
+  {
+   "id": "57098",
+   "datum": "2027-02-07",
+   "slutdatum": "2027-02-07",
+   "typ": "Specialsök",
+   "klubb": "Botkyrka Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-15 07:09",
+   "anmalan_slut": "2027-01-17 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "http://www.botkyrkabk.se"
   },
   {
    "id": "55649",
@@ -2846,6 +2845,22 @@
    "url": "www.amalsbhk.se"
   },
   {
+   "id": "57099",
+   "datum": "2027-03-21",
+   "slutdatum": "2027-03-21",
+   "typ": "Specialsök",
+   "klubb": "Botkyrka Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-15 07:10",
+   "anmalan_slut": "2027-02-28 23:59",
+   "klasser": [
+    "Specialsök klass 1",
+    "Specialsök klass 2"
+   ],
+   "url": "http://www.botkyrkabk.se"
+  },
+  {
    "id": "57094",
    "datum": "2027-03-21",
    "slutdatum": "2027-03-21",
@@ -3925,6 +3940,23 @@
    "url": "http://www.sbk-svedala.se/"
   },
   {
+   "id": "57102",
+   "datum": "2027-04-04",
+   "slutdatum": "2027-04-04",
+   "typ": "Bruks",
+   "klubb": "Svenska Rottweilerklubben",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-15 10:05",
+   "anmalan_slut": "2027-03-14 23:59",
+   "klasser": [
+    "Patrullhund lägre",
+    "Patrullhund högre",
+    "Patrullhund elit"
+   ],
+   "url": "http://www.rottweilerklubben.se/"
+  },
+  {
    "id": "56656",
    "datum": "2027-04-04",
    "slutdatum": "2027-04-04",
@@ -4951,6 +4983,21 @@
     "Lydnadsklass 2"
    ],
    "url": "http://www.borasbk.se"
+  },
+  {
+   "id": "57100",
+   "datum": "2027-04-17",
+   "slutdatum": "2027-04-17",
+   "typ": "Specialsök",
+   "klubb": "Botkyrka Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-15 07:13",
+   "anmalan_slut": "2027-03-27 23:59",
+   "klasser": [
+    "Specialsök klass 2"
+   ],
+   "url": "http://www.botkyrkabk.se"
   },
   {
    "id": "55741",
@@ -9749,6 +9796,22 @@
    "url": "http://matforsbhk.se"
   },
   {
+   "id": "57007",
+   "datum": "2027-05-11",
+   "slutdatum": "2027-05-11",
+   "typ": "Rallylydnad",
+   "klubb": "Sörmons Hundklubb LKk",
+   "distrikt": "Kennelklubbar",
+   "status": "opened",
+   "anmalan_start": "2026-12-15 10:05",
+   "anmalan_slut": "2027-04-20 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare"
+   ],
+   "url": "http://sormonshundklubb.hundpoolen.nu/"
+  },
+  {
    "id": "56155",
    "datum": "2027-05-11",
    "slutdatum": "2027-05-11",
@@ -9762,6 +9825,21 @@
     "Lydnadsklass 3"
    ],
    "url": "http://vasbybrukshundklubb.se/"
+  },
+  {
+   "id": "57101",
+   "datum": "2027-05-12",
+   "slutdatum": "2027-05-12",
+   "typ": "Specialsök",
+   "klubb": "Botkyrka Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-15 07:17",
+   "anmalan_slut": "2027-04-21 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "http://www.botkyrkabk.se"
   },
   {
    "id": "56052",
@@ -10324,7 +10402,7 @@
    "typ": "Rallylydnad",
    "klubb": "Torsås Brukshundklubb",
    "distrikt": "Småland",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-08-14 16:08",
    "anmalan_slut": "2027-04-24 23:59",
    "klasser": [
@@ -13538,6 +13616,22 @@
     "Rallylydnad nybörjare"
    ],
    "url": "http://www.sbk.nu/klubbar/nora/"
+  },
+  {
+   "id": "57037",
+   "datum": "2027-06-05",
+   "slutdatum": "2027-06-05",
+   "typ": "SAR",
+   "klubb": "Nyköpings Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-15 07:18",
+   "anmalan_slut": "2027-05-15 23:59",
+   "klasser": [
+    "RH-FL V",
+    "RH-FL A"
+   ],
+   "url": "www.nykopingsbk.se"
   },
   {
    "id": "55887",
@@ -16884,6 +16978,28 @@
    "url": "http://olandsbrukshundklubb.wordpress.com/"
   },
   {
+   "id": "57086",
+   "datum": "2027-07-24",
+   "slutdatum": "2027-07-24",
+   "typ": "Rallylydnad",
+   "klubb": "Njurunda Brukshundklubb",
+   "distrikt": "Mellannorrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-15 10:57",
+   "anmalan_slut": "2027-07-03 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning",
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "www.njurundabhk.se"
+  },
+  {
    "id": "55089",
    "datum": "2027-07-24",
    "slutdatum": "2027-07-24",
@@ -16995,7 +17111,7 @@
    "typ": "Rallylydnad",
    "klubb": "Valbo Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-10-30 17:59",
    "anmalan_slut": "2027-07-04 23:59",
    "klasser": [
@@ -18529,7 +18645,7 @@
    "typ": "Rallylydnad",
    "klubb": "Valbo Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-10-31 19:23",
    "anmalan_slut": "2027-07-31 23:59",
    "klasser": [
@@ -20082,6 +20198,21 @@
    "url": "www.skasaka.se"
   },
   {
+   "id": "56844",
+   "datum": "2027-09-05",
+   "slutdatum": "2027-09-05",
+   "typ": "Exteriörbeskrivning",
+   "klubb": "Schäferhundklubben Åstorp",
+   "distrikt": "Schäfer Skåne-Blekinge",
+   "status": "opened",
+   "anmalan_start": "2026-11-04 15:23",
+   "anmalan_slut": "2027-08-15 23:59",
+   "klasser": [
+    "Exteriörbeskrivning"
+   ],
+   "url": ""
+  },
+  {
    "id": "56194",
    "datum": "2027-09-05",
    "slutdatum": "2027-09-05",
@@ -20949,21 +21080,6 @@
    "url": "http://www.roslagensbk.se"
   },
   {
-   "id": "56844",
-   "datum": "2027-09-12",
-   "slutdatum": "2027-09-12",
-   "typ": "Exteriörbeskrivning",
-   "klubb": "Schäferhundklubben Åstorp",
-   "distrikt": "Schäfer Skåne-Blekinge",
-   "status": "opened",
-   "anmalan_start": "2026-11-04 15:23",
-   "anmalan_slut": "2027-08-22 23:59",
-   "klasser": [
-    "Exteriörbeskrivning"
-   ],
-   "url": ""
-  },
-  {
    "id": "55966",
    "datum": "2027-09-12",
    "slutdatum": "2027-09-12",
@@ -21026,7 +21142,7 @@
    "typ": "Rallylydnad",
    "klubb": "Valbo Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-10-30 17:58",
    "anmalan_slut": "2027-08-22 23:59",
    "klasser": [
@@ -24496,7 +24612,7 @@
    "typ": "Rallylydnad",
    "klubb": "Valbo Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-10-30 17:58",
    "anmalan_slut": "2027-10-08 23:59",
    "klasser": [
@@ -25148,7 +25264,7 @@
    "typ": "Lydnad",
    "klubb": "Hallsbergs Brukshundklubb",
    "distrikt": "Närke",
-   "status": "published",
+   "status": "opened",
    "anmalan_start": "2026-10-29 17:43",
    "anmalan_slut": "2027-10-23 23:59",
    "klasser": [
@@ -25456,7 +25572,7 @@
    "typ": "Rallylydnad",
    "klubb": "Valbo Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-10-30 17:58",
    "anmalan_slut": "2027-10-31 23:59",
    "klasser": [
@@ -25751,7 +25867,7 @@
    "typ": "Rallylydnad",
    "klubb": "Valbo Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-10-30 17:58",
    "anmalan_slut": "2027-11-21 23:59",
    "klasser": [
