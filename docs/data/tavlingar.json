@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16",
+ "uppdaterad": "2026-12-17",
  "tavlingar": [
   {
    "id": "56421",
@@ -431,7 +431,7 @@
    "typ": "Lydnad",
    "klubb": "Hallsbergs Brukshundklubb",
    "distrikt": "Närke",
-   "status": "opened",
+   "status": "late",
    "anmalan_start": "2026-10-28 16:38",
    "anmalan_slut": "2026-12-16 23:59",
    "klasser": [
@@ -446,7 +446,7 @@
    "typ": "Rallylydnad",
    "klubb": "Linköpings Hundungdom",
    "distrikt": "Östergötland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-11-11 15:21",
    "anmalan_slut": "2026-12-16 23:59",
    "klasser": [
@@ -462,7 +462,7 @@
    "typ": "Rallylydnad",
    "klubb": "Roslagens Brukshundklubb",
    "distrikt": "Uppland",
-   "status": "opened",
+   "status": "late",
    "anmalan_start": "2026-09-28 06:42",
    "anmalan_slut": "2026-12-16 23:59",
    "klasser": [
@@ -480,11 +480,12 @@
    "typ": "Specialsök",
    "klubb": "Sollefteå Brukshundklubb",
    "distrikt": "Mellannorrland",
-   "status": "opened",
+   "status": "late",
    "anmalan_start": "2026-09-17 10:44",
    "anmalan_slut": "2026-12-16 23:59",
    "klasser": [
-    "Specialsök klass 2"
+    "Specialsök klass 2",
+    "Specialsök klass 1"
    ],
    "url": "http://www.sollefteabhk.se"
   },
@@ -495,7 +496,7 @@
    "typ": "Rallylydnad",
    "klubb": "Vit Herdehundklubb",
    "distrikt": "Rasklubb",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-11-16 12:27",
    "anmalan_slut": "2026-12-16 23:59",
    "klasser": [
@@ -513,7 +514,7 @@
    "typ": "Specialsök",
    "klubb": "Östhammar Brukshundklubb",
    "distrikt": "Uppland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-11-22 15:29",
    "anmalan_slut": "2026-12-16 23:59",
    "klasser": [
@@ -2566,6 +2567,21 @@
     "Rallylydnad mästare"
    ],
    "url": "http://www.ubhk.se"
+  },
+  {
+   "id": "57108",
+   "datum": "2027-03-20",
+   "slutdatum": "2027-03-20",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Eskilstuna Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-16 18:23",
+   "anmalan_slut": "2027-02-27 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://eskilstunabk.se"
   },
   {
    "id": "57038",
@@ -5033,6 +5049,21 @@
     "Sök elitklass"
    ],
    "url": "www.enkopingsbk.se"
+  },
+  {
+   "id": "57109",
+   "datum": "2027-04-17",
+   "slutdatum": "2027-04-17",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Eskilstuna Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-16 18:24",
+   "anmalan_slut": "2027-03-27 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://eskilstunabk.se"
   },
   {
    "id": "55977",
@@ -9357,11 +9388,12 @@
    "klubb": "Örebro Brukshundklubb",
    "distrikt": "Närke",
    "status": "opened",
-   "anmalan_start": "2026-11-02 15:42",
-   "anmalan_slut": "2027-04-17 23:59",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
     "Patrullhund högre",
-    "Patrullhund elit"
+    "Patrullhund elit",
+    "Patrullhund lägre"
    ],
    "url": "http://www.orebrobk.nu"
   },
@@ -11668,6 +11700,21 @@
     "Spår lägre klass"
    ],
    "url": "https://www.edsbynsbk.se/"
+  },
+  {
+   "id": "57110",
+   "datum": "2027-05-23",
+   "slutdatum": "2027-05-23",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Eskilstuna Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-16 18:26",
+   "anmalan_slut": "2027-05-02 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://eskilstunabk.se"
   },
   {
    "id": "56274",
@@ -18505,6 +18552,36 @@
    "url": "http://www.bhbk.se"
   },
   {
+   "id": "57111",
+   "datum": "2027-08-21",
+   "slutdatum": "2027-08-21",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Eskilstuna Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-16 18:28",
+   "anmalan_slut": "2027-07-31 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://eskilstunabk.se"
+  },
+  {
+   "id": "57112",
+   "datum": "2027-08-21",
+   "slutdatum": "2027-08-21",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Eskilstuna Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-16 18:29",
+   "anmalan_slut": "2027-07-31 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://eskilstunabk.se"
+  },
+  {
    "id": "56287",
    "datum": "2027-08-21",
    "slutdatum": "2027-08-21",
@@ -21270,6 +21347,21 @@
     "Mentaltest (MT)"
    ],
    "url": "http://www.bhbk.se"
+  },
+  {
+   "id": "57113",
+   "datum": "2027-09-18",
+   "slutdatum": "2027-09-18",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Eskilstuna Brukshundklubb",
+   "distrikt": "Sörmland",
+   "status": "opened",
+   "anmalan_start": "2026-12-16 18:30",
+   "anmalan_slut": "2027-08-28 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://eskilstunabk.se"
   },
   {
    "id": "56232",
