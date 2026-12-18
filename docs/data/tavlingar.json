@@ -1,53 +1,6 @@
 {
- "uppdaterad": "2026-12-17",
+ "uppdaterad": "2026-12-18",
  "tavlingar": [
-  {
-   "id": "56421",
-   "datum": "2026-12-17",
-   "slutdatum": "2026-12-17",
-   "typ": "Rallylydnad",
-   "klubb": "Borlänge Brukshundklubb",
-   "distrikt": "Dalarna",
-   "status": "closed",
-   "anmalan_start": "2026-10-26 11:59",
-   "anmalan_slut": "2026-11-26 23:59",
-   "klasser": [
-    "Rallylydnad nybörjare",
-    "Rallylydnad nybörjare"
-   ],
-   "url": "Borlangebk.se"
-  },
-  {
-   "id": "56515",
-   "datum": "2026-12-17",
-   "slutdatum": "2026-12-17",
-   "typ": "Specialsök",
-   "klubb": "Lidköpings Brukshundklubb",
-   "distrikt": "Skaraborg",
-   "status": "closed",
-   "anmalan_start": "2026-10-27 06:35",
-   "anmalan_slut": "2026-11-26 23:59",
-   "klasser": [
-    "Specialsök klass 1"
-   ],
-   "url": "http://www.lidkopingbk.se"
-  },
-  {
-   "id": "57000",
-   "datum": "2026-12-17",
-   "slutdatum": "2026-12-17",
-   "typ": "Rallylydnad",
-   "klubb": "Piteå Hundungdom",
-   "distrikt": "Övre Norrland",
-   "status": "closed",
-   "anmalan_start": "2026-11-25 16:15",
-   "anmalan_slut": "2026-11-26 23:59",
-   "klasser": [
-    "Rallylydnad nybörjare",
-    "Rallylydnad nybörjare"
-   ],
-   "url": "www.piteahundungdom.weebly.com"
-  },
   {
    "id": "55563",
    "datum": "2026-12-19",
@@ -55,7 +8,7 @@
    "typ": "Rallylydnad",
    "klubb": "Kiruna brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-10-04 17:36",
    "anmalan_slut": "2026-11-28 23:59",
    "klasser": [
@@ -382,7 +335,7 @@
    "typ": "Lydnad",
    "klubb": "Hallsbergs Brukshundklubb",
    "distrikt": "Närke",
-   "status": "closed",
+   "status": "late",
    "anmalan_start": "2026-10-28 16:38",
    "anmalan_slut": "2026-12-15 23:59",
    "klasser": [
@@ -462,7 +415,7 @@
    "typ": "Rallylydnad",
    "klubb": "Roslagens Brukshundklubb",
    "distrikt": "Uppland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-09-28 06:42",
    "anmalan_slut": "2026-12-16 23:59",
    "klasser": [
@@ -480,7 +433,7 @@
    "typ": "Specialsök",
    "klubb": "Sollefteå Brukshundklubb",
    "distrikt": "Mellannorrland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-09-17 10:44",
    "anmalan_slut": "2026-12-16 23:59",
    "klasser": [
@@ -2391,6 +2344,21 @@
     "Rallylydnad nybörjare"
    ],
    "url": "http://www.karlstadbk.com"
+  },
+  {
+   "id": "57115",
+   "datum": "2027-03-13",
+   "slutdatum": "2027-03-13",
+   "typ": "Specialsök",
+   "klubb": "Kils Brukshundklubb",
+   "distrikt": "Värmland-Dal",
+   "status": "opened",
+   "anmalan_start": "2026-12-17 18:23",
+   "anmalan_slut": "2027-02-20 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "http://kilsbhk.com"
   },
   {
    "id": "56494",
