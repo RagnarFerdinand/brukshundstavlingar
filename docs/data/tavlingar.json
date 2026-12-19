@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18",
+ "uppdaterad": "2026-12-19",
  "tavlingar": [
   {
    "id": "55563",
@@ -2615,6 +2615,21 @@
    "url": "laholmsbk.se"
   },
   {
+   "id": "57129",
+   "datum": "2027-03-20",
+   "slutdatum": "2027-03-20",
+   "typ": "Specialsök",
+   "klubb": "Luleå Brukshundklubb",
+   "distrikt": "Övre Norrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-19 08:54",
+   "anmalan_slut": "2027-02-27 23:59",
+   "klasser": [
+    "Specialsök klass 2"
+   ],
+   "url": "http://www.lulebk.nu"
+  },
+  {
    "id": "56617",
    "datum": "2027-03-20",
    "slutdatum": "2027-03-20",
@@ -2907,6 +2922,21 @@
     "Spår appellklass"
    ],
    "url": "www.sbklinkoping.com"
+  },
+  {
+   "id": "57130",
+   "datum": "2027-03-21",
+   "slutdatum": "2027-03-21",
+   "typ": "Specialsök",
+   "klubb": "Luleå Brukshundklubb",
+   "distrikt": "Övre Norrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-19 08:56",
+   "anmalan_slut": "2027-02-28 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "http://www.lulebk.nu"
   },
   {
    "id": "55516",
@@ -3677,6 +3707,21 @@
     "Skydd elitklass"
    ],
    "url": "http://www.orebrobk.nu"
+  },
+  {
+   "id": "57120",
+   "datum": "2027-04-04",
+   "slutdatum": "2027-04-04",
+   "typ": "SAR",
+   "klubb": "Eslövs Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-19 08:30",
+   "anmalan_slut": "2027-03-14 23:59",
+   "klasser": [
+    "RH-FL V"
+   ],
+   "url": "http://www.sbkeslov.se"
   },
   {
    "id": "56120",
@@ -10412,6 +10457,22 @@
     "Spår appellklass"
    ],
    "url": "http://www.sodertaljebk.se/Start"
+  },
+  {
+   "id": "57118",
+   "datum": "2027-05-15",
+   "slutdatum": "2027-05-15",
+   "typ": "Rallylydnad",
+   "klubb": "Tibro Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-18 18:47",
+   "anmalan_slut": "2027-04-24 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare"
+   ],
+   "url": "http://www.tibrobk.se"
   },
   {
    "id": "55088",
@@ -17834,6 +17895,21 @@
    "url": "Borlangebk.se"
   },
   {
+   "id": "57121",
+   "datum": "2027-08-14",
+   "slutdatum": "2027-08-14",
+   "typ": "SAR",
+   "klubb": "Eslövs Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-19 08:30",
+   "anmalan_slut": "2027-07-24 23:59",
+   "klasser": [
+    "RH-FL A"
+   ],
+   "url": "http://www.sbkeslov.se"
+  },
+  {
    "id": "56230",
    "datum": "2027-08-14",
    "slutdatum": "2027-08-14",
@@ -18092,6 +18168,22 @@
    "url": "www.skutskarsbrukshund.com"
   },
   {
+   "id": "57119",
+   "datum": "2027-08-14",
+   "slutdatum": "2027-08-14",
+   "typ": "Rallylydnad",
+   "klubb": "Tibro Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-18 18:47",
+   "anmalan_slut": "2027-07-24 23:59",
+   "klasser": [
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning"
+   ],
+   "url": "http://www.tibrobk.se"
+  },
+  {
    "id": "56649",
    "datum": "2027-08-14",
    "slutdatum": "2027-08-14",
@@ -18157,6 +18249,21 @@
     "Rapport elitklass"
    ],
    "url": "www.enkopingsbk.se"
+  },
+  {
+   "id": "57122",
+   "datum": "2027-08-15",
+   "slutdatum": "2027-08-15",
+   "typ": "SAR",
+   "klubb": "Eslövs Brukshundklubb",
+   "distrikt": "Skåne",
+   "status": "opened",
+   "anmalan_start": "2026-12-19 08:30",
+   "anmalan_slut": "2027-07-25 23:59",
+   "klasser": [
+    "RH-FL B"
+   ],
+   "url": "http://www.sbkeslov.se"
   },
   {
    "id": "57022",
