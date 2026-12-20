@@ -1,26 +1,6 @@
 {
- "uppdaterad": "2026-12-19",
+ "uppdaterad": "2026-12-20",
  "tavlingar": [
-  {
-   "id": "55563",
-   "datum": "2026-12-19",
-   "slutdatum": "2026-12-19",
-   "typ": "Rallylydnad",
-   "klubb": "Kiruna brukshundklubb",
-   "distrikt": "Övre Norrland",
-   "status": "closed",
-   "anmalan_start": "2026-10-04 17:36",
-   "anmalan_slut": "2026-11-28 23:59",
-   "klasser": [
-    "Rallylydnad nybörjare",
-    "Rallylydnad nybörjare",
-    "Rallylydnad nybörjare",
-    "Rallylydnad avancerad",
-    "Rallylydnad avancerad",
-    "Rallylydnad avancerad"
-   ],
-   "url": "Kirunabhk.wordpress.com"
-  },
   {
    "id": "55564",
    "datum": "2026-12-20",
@@ -28,7 +8,7 @@
    "typ": "Rallylydnad",
    "klubb": "Kiruna brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-10-04 17:36",
    "anmalan_slut": "2026-11-29 23:59",
    "klasser": [
@@ -100,7 +80,7 @@
    "typ": "Rallylydnad",
    "klubb": "Gävle Brukshundklubb",
    "distrikt": "Gävleborg",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-05-02 18:46",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -497,7 +477,7 @@
    "typ": "Lydnad",
    "klubb": "Fagersta Brukshundklubb",
    "distrikt": "Västmanland",
-   "status": "opened",
+   "status": "late",
    "anmalan_start": "2026-10-11 10:26",
    "anmalan_slut": "2026-12-19 23:59",
    "klasser": [
@@ -1033,6 +1013,24 @@
     "Rallylydnad avancerad"
    ],
    "url": "http://www.ubhk.se"
+  },
+  {
+   "id": "57123",
+   "datum": "2027-01-30",
+   "slutdatum": "2027-01-30",
+   "typ": "Lydnad",
+   "klubb": "Åre Brukshundklubb",
+   "distrikt": "Mellannorrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-19 18:52",
+   "anmalan_slut": "2027-01-09 23:59",
+   "klasser": [
+    "Lydnad Startklass",
+    "Lydnad Startklass",
+    "Lydnadsklass 1",
+    "Lydnadsklass 1"
+   ],
+   "url": "arebhk.se"
   },
   {
    "id": "56960",
@@ -11264,6 +11262,22 @@
    "url": "http://kbruks.dinstudio.se/"
   },
   {
+   "id": "57132",
+   "datum": "2027-05-22",
+   "slutdatum": "2027-05-22",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Kungsörs Brukshundklubb",
+   "distrikt": "Västmanland",
+   "status": "opened",
+   "anmalan_start": "2026-12-19 18:43",
+   "anmalan_slut": "2027-05-01 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)",
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.kungsorsbhk.com"
+  },
+  {
    "id": "56903",
    "datum": "2027-05-22",
    "slutdatum": "2027-05-22",
@@ -17032,6 +17046,22 @@
    "url": "www.gavlebk.se"
   },
   {
+   "id": "57041",
+   "datum": "2027-07-18",
+   "slutdatum": "2027-07-18",
+   "typ": "IGP",
+   "klubb": "Gävle Brukshundklubb",
+   "distrikt": "Gävleborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-19 11:48",
+   "anmalan_slut": "2027-06-27 23:59",
+   "klasser": [
+    "IFH 1 ",
+    "IFH 2 "
+   ],
+   "url": "www.gavlebk.se"
+  },
+  {
    "id": "56377",
    "datum": "2027-07-18",
    "slutdatum": "2027-07-18",
@@ -19863,6 +19893,21 @@
     "Lydnadsklass 3"
    ],
    "url": "http://kbruks.dinstudio.se/"
+  },
+  {
+   "id": "57133",
+   "datum": "2027-09-04",
+   "slutdatum": "2027-09-04",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Kungsörs Brukshundklubb",
+   "distrikt": "Västmanland",
+   "status": "opened",
+   "anmalan_start": "2026-12-19 18:46",
+   "anmalan_slut": "2027-08-14 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.kungsorsbhk.com"
   },
   {
    "id": "56599",
