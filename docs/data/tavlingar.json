@@ -1,26 +1,6 @@
 {
- "uppdaterad": "2026-12-20",
+ "uppdaterad": "2026-12-21",
  "tavlingar": [
-  {
-   "id": "55564",
-   "datum": "2026-12-20",
-   "slutdatum": "2026-12-20",
-   "typ": "Rallylydnad",
-   "klubb": "Kiruna brukshundklubb",
-   "distrikt": "Övre Norrland",
-   "status": "closed",
-   "anmalan_start": "2026-10-04 17:36",
-   "anmalan_slut": "2026-11-29 23:59",
-   "klasser": [
-    "Rallylydnad fortsättning",
-    "Rallylydnad fortsättning",
-    "Rallylydnad fortsättning",
-    "Rallylydnad mästare",
-    "Rallylydnad mästare",
-    "Rallylydnad mästare"
-   ],
-   "url": "Kirunabhk.wordpress.com"
-  },
   {
    "id": "54795",
    "datum": "2026-12-22",
@@ -462,10 +442,11 @@
    "typ": "Specialsök",
    "klubb": "Nynäshamns Brukshundklubb",
    "distrikt": "Sörmland",
-   "status": "opened",
-   "anmalan_start": "2026-09-18 17:40",
-   "anmalan_slut": "2026-12-18 23:59",
+   "status": "closed",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
+    "Specialsök klass 1",
     "Specialsök klass 1"
    ],
    "url": "http://www.nynasbk.com"
@@ -493,7 +474,7 @@
    "typ": "Specialsök",
    "klubb": "Kalmar Brukshundklubb",
    "distrikt": "Småland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-11-19 20:51",
    "anmalan_slut": "2026-12-19 23:59",
    "klasser": [
@@ -508,7 +489,7 @@
    "typ": "Lydnad",
    "klubb": "Motala Brukshundklubb",
    "distrikt": "Östergötland",
-   "status": "opened",
+   "status": "late",
    "anmalan_start": "2026-11-01 20:30",
    "anmalan_slut": "2026-12-19 23:59",
    "klasser": [
@@ -524,7 +505,7 @@
    "typ": "Lydnad",
    "klubb": "Fagersta Brukshundklubb",
    "distrikt": "Västmanland",
-   "status": "opened",
+   "status": "closed",
    "anmalan_start": "2026-10-11 10:25",
    "anmalan_slut": "2026-12-20 23:59",
    "klasser": [
@@ -540,7 +521,7 @@
    "typ": "Lydnad",
    "klubb": "Ragunda Brukshundklubb",
    "distrikt": "Mellannorrland",
-   "status": "opened",
+   "status": "late",
    "anmalan_start": "2026-11-01 18:37",
    "anmalan_slut": "2026-12-20 23:59",
    "klasser": [
@@ -548,6 +529,23 @@
     "Lydnad Startklass"
    ],
    "url": "www.ragundabhk.com"
+  },
+  {
+   "id": "57140",
+   "datum": "2027-01-14",
+   "slutdatum": "2027-01-14",
+   "typ": "Rallylydnad",
+   "klubb": "Curly Coated Retriever Klubben",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 08:41",
+   "anmalan_slut": "2026-12-24 23:59",
+   "klasser": [
+    "Rallylydnad mästare",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "curlycoated.se"
   },
   {
    "id": "56988",
@@ -950,6 +948,23 @@
    "url": "www.gavlebk.se"
   },
   {
+   "id": "57141",
+   "datum": "2027-01-28",
+   "slutdatum": "2027-01-28",
+   "typ": "Rallylydnad",
+   "klubb": "Curly Coated Retriever Klubben",
+   "distrikt": "Rasklubb",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 08:41",
+   "anmalan_slut": "2027-01-07 23:59",
+   "klasser": [
+    "Rallylydnad mästare",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "curlycoated.se"
+  },
+  {
    "id": "55180",
    "datum": "2027-01-28",
    "slutdatum": "2027-01-28",
@@ -1342,6 +1357,22 @@
     "Rallylydnad mästare"
    ],
    "url": "http://www.ulricehamnsbk.se"
+  },
+  {
+   "id": "57104",
+   "datum": "2027-02-13",
+   "slutdatum": "2027-02-13",
+   "typ": "Rallylydnad",
+   "klubb": "Åmåls Brukshundklubb",
+   "distrikt": "Värmland-Dal",
+   "status": "opened",
+   "anmalan_start": "2026-12-20 19:36",
+   "anmalan_slut": "2027-01-23 23:59",
+   "klasser": [
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "www.amalsbhk.se"
   },
   {
    "id": "57016",
@@ -2550,6 +2581,21 @@
    "url": "http://eskilstunabk.se"
   },
   {
+   "id": "57135",
+   "datum": "2027-03-20",
+   "slutdatum": "2027-03-20",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hallabergs Brukshundklubb, Genevad",
+   "distrikt": "Halland",
+   "status": "opened",
+   "anmalan_start": "2026-12-20 15:30",
+   "anmalan_slut": "2027-02-27 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": ""
+  },
+  {
    "id": "57038",
    "datum": "2027-03-20",
    "slutdatum": "2027-03-20",
@@ -2626,6 +2672,21 @@
     "Specialsök klass 2"
    ],
    "url": "http://www.lulebk.nu"
+  },
+  {
+   "id": "57142",
+   "datum": "2027-03-20",
+   "slutdatum": "2027-03-20",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Mönsterås Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 10:36",
+   "anmalan_slut": "2027-02-27 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.monsterasbk.se"
   },
   {
    "id": "56617",
@@ -3568,6 +3629,21 @@
    "url": "www.nykopingsbk.se"
   },
   {
+   "id": "56923",
+   "datum": "2027-04-03",
+   "slutdatum": "2027-04-03",
+   "typ": "Bruks",
+   "klubb": "Orust Brukshundklubb",
+   "distrikt": "Västra",
+   "status": "opened",
+   "anmalan_start": "2026-12-20 16:29",
+   "anmalan_slut": "2027-03-13 23:59",
+   "klasser": [
+    "Spår appellklass"
+   ],
+   "url": "www.orustbrukshundklubb.se"
+  },
+  {
    "id": "56746",
    "datum": "2027-04-03",
    "slutdatum": "2027-04-03",
@@ -4062,6 +4138,22 @@
     "Spår appellklass"
    ],
    "url": "http://www.borasbk.se"
+  },
+  {
+   "id": "57131",
+   "datum": "2027-04-10",
+   "slutdatum": "2027-04-10",
+   "typ": "Rallylydnad",
+   "klubb": "Ale Brukshundklubb",
+   "distrikt": "Västra",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 09:07",
+   "anmalan_slut": "2027-03-20 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare"
+   ],
+   "url": "www.alebk.se"
   },
   {
    "id": "56350",
@@ -6265,6 +6357,21 @@
     "Rallylydnad mästare"
    ],
    "url": "http://www.hagforsbrukshundklubb.se"
+  },
+  {
+   "id": "57136",
+   "datum": "2027-04-24",
+   "slutdatum": "2027-04-24",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hallabergs Brukshundklubb, Genevad",
+   "distrikt": "Halland",
+   "status": "opened",
+   "anmalan_start": "2026-12-20 15:33",
+   "anmalan_slut": "2027-04-03 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": ""
   },
   {
    "id": "55601",
@@ -10274,6 +10381,21 @@
    "url": "www.sbklinkoping.com"
   },
   {
+   "id": "57143",
+   "datum": "2027-05-15",
+   "slutdatum": "2027-05-15",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Mönsterås Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 10:39",
+   "anmalan_slut": "2027-04-24 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.monsterasbk.se"
+  },
+  {
    "id": "55650",
    "datum": "2027-05-15",
    "slutdatum": "2027-05-15",
@@ -10489,6 +10611,24 @@
     "Rallylydnad avancerad"
    ],
    "url": "http://www.torsasbk.se"
+  },
+  {
+   "id": "57134",
+   "datum": "2027-05-15",
+   "slutdatum": "2027-05-15",
+   "typ": "Rallylydnad",
+   "klubb": "Vimmerby Brukshundklubb",
+   "distrikt": "Östergötland",
+   "status": "opened",
+   "anmalan_start": "2026-12-20 17:40",
+   "anmalan_slut": "2027-04-24 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning"
+   ],
+   "url": "http://www.vimmerbybrukshundklubb.se/"
   },
   {
    "id": "57046",
@@ -11182,6 +11322,21 @@
     "Lydnadsklass 1"
    ],
    "url": "http://www.hagforsbrukshundklubb.se"
+  },
+  {
+   "id": "57137",
+   "datum": "2027-05-22",
+   "slutdatum": "2027-05-22",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hallabergs Brukshundklubb, Genevad",
+   "distrikt": "Halland",
+   "status": "opened",
+   "anmalan_start": "2026-12-20 15:37",
+   "anmalan_slut": "2027-05-01 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": ""
   },
   {
    "id": "56797",
@@ -19296,6 +19451,21 @@
    "url": "https://www.marsta-sigtunabk.com/"
   },
   {
+   "id": "57144",
+   "datum": "2027-08-28",
+   "slutdatum": "2027-08-28",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Mönsterås Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 10:42",
+   "anmalan_slut": "2027-08-07 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.monsterasbk.se"
+  },
+  {
    "id": "56106",
    "datum": "2027-08-28",
    "slutdatum": "2027-08-28",
@@ -20893,7 +21063,7 @@
    "typ": "Lydnad",
    "klubb": "Motala Brukshundklubb",
    "distrikt": "Östergötland",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-11-01 20:29",
    "anmalan_slut": "2027-08-21 23:59",
    "klasser": [
@@ -22328,6 +22498,21 @@
     "Spår lägre klass"
    ],
    "url": "http://www.edsbrukshundklubb.se"
+  },
+  {
+   "id": "57138",
+   "datum": "2027-09-25",
+   "slutdatum": "2027-09-25",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hallabergs Brukshundklubb, Genevad",
+   "distrikt": "Halland",
+   "status": "opened",
+   "anmalan_start": "2026-12-20 15:44",
+   "anmalan_slut": "2027-09-04 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": ""
   },
   {
    "id": "55598",
@@ -23796,6 +23981,21 @@
     "Lydnad Startklass"
    ],
    "url": "https://www.marsta-sigtunabk.com/"
+  },
+  {
+   "id": "57145",
+   "datum": "2027-10-09",
+   "slutdatum": "2027-10-09",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Mönsterås Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 10:45",
+   "anmalan_slut": "2027-09-18 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "www.monsterasbk.se"
   },
   {
    "id": "56085",
