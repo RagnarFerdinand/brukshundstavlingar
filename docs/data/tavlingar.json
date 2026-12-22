@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21",
+ "uppdaterad": "2026-12-22",
  "tavlingar": [
   {
    "id": "54795",
@@ -489,7 +489,7 @@
    "typ": "Lydnad",
    "klubb": "Motala Brukshundklubb",
    "distrikt": "Östergötland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-11-01 20:30",
    "anmalan_slut": "2026-12-19 23:59",
    "klasser": [
@@ -1291,6 +1291,21 @@
     "Lydnadsklass 3"
    ],
    "url": "www.elfsborgsbhk.se"
+  },
+  {
+   "id": "57149",
+   "datum": "2027-02-13",
+   "slutdatum": "2027-02-13",
+   "typ": "Specialsök",
+   "klubb": "Filipstads Brukshundklubb",
+   "distrikt": "Värmland-Dal",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 14:48",
+   "anmalan_slut": "2027-01-23 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "www.filipstadsbrukshundklubb.se"
   },
   {
    "id": "56225",
@@ -2339,6 +2354,24 @@
    "url": "http://www.sbkeslov.se"
   },
   {
+   "id": "57124",
+   "datum": "2027-03-13",
+   "slutdatum": "2027-03-13",
+   "typ": "Rallylydnad",
+   "klubb": "Gagnef-Floda Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 14:49",
+   "anmalan_slut": "2027-02-20 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "www.g-fbk.se"
+  },
+  {
    "id": "55914",
    "datum": "2027-03-13",
    "slutdatum": "2027-03-13",
@@ -2449,6 +2482,24 @@
     "Spår appellklass"
    ],
    "url": "http://ullaredsbk.se"
+  },
+  {
+   "id": "57126",
+   "datum": "2027-03-14",
+   "slutdatum": "2027-03-14",
+   "typ": "Rallylydnad",
+   "klubb": "Gagnef-Floda Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 14:49",
+   "anmalan_slut": "2027-02-21 23:59",
+   "klasser": [
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning",
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad"
+   ],
+   "url": "www.g-fbk.se"
   },
   {
    "id": "56932",
@@ -5326,6 +5377,21 @@
     "Sök elitklass"
    ],
    "url": "http://www.marksbk.se"
+  },
+  {
+   "id": "57146",
+   "datum": "2027-04-17",
+   "slutdatum": "2027-04-17",
+   "typ": "Mentaltest (MT)",
+   "klubb": "Mönsterås Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 10:47",
+   "anmalan_slut": "2027-03-27 23:59",
+   "klasser": [
+    "Mentaltest (MT)"
+   ],
+   "url": "www.monsterasbk.se"
   },
   {
    "id": "56292",
@@ -9506,8 +9572,8 @@
    "klubb": "Örebro Brukshundklubb",
    "distrikt": "Närke",
    "status": "opened",
-   "anmalan_start": "",
-   "anmalan_slut": "",
+   "anmalan_start": "2026-11-02 15:42",
+   "anmalan_slut": "2027-04-17 23:59",
    "klasser": [
     "Patrullhund högre",
     "Patrullhund elit",
@@ -15499,6 +15565,21 @@
    "url": "https://osthammarsbk.wordpress.com/"
   },
   {
+   "id": "57114",
+   "datum": "2027-06-14",
+   "slutdatum": "2027-06-14",
+   "typ": "Lydnad",
+   "klubb": "Nedansiljans Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 14:49",
+   "anmalan_slut": "2027-05-24 23:59",
+   "klasser": [
+    "Lydnad Startklass"
+   ],
+   "url": "http://www.nedansiljansbk.se"
+  },
+  {
    "id": "56284",
    "datum": "2027-06-15",
    "slutdatum": "2027-06-15",
@@ -19370,6 +19451,26 @@
    "url": "https://www.edsbynsbk.se/"
   },
   {
+   "id": "57127",
+   "datum": "2027-08-28",
+   "slutdatum": "2027-08-28",
+   "typ": "Rallylydnad",
+   "klubb": "Gagnef-Floda Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 14:49",
+   "anmalan_slut": "2027-08-07 23:59",
+   "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad nybörjare",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare",
+    "Rallylydnad mästare"
+   ],
+   "url": "www.g-fbk.se"
+  },
+  {
    "id": "55641",
    "datum": "2027-08-28",
    "slutdatum": "2027-08-28",
@@ -19650,6 +19751,26 @@
     "Rallylydnad nybörjare"
    ],
    "url": "www.alebk.se"
+  },
+  {
+   "id": "57128",
+   "datum": "2027-08-29",
+   "slutdatum": "2027-08-29",
+   "typ": "Rallylydnad",
+   "klubb": "Gagnef-Floda Brukshundklubb",
+   "distrikt": "Dalarna",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 14:49",
+   "anmalan_slut": "2027-08-08 23:59",
+   "klasser": [
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning",
+    "Rallylydnad fortsättning",
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad",
+    "Rallylydnad avancerad"
+   ],
+   "url": "www.g-fbk.se"
   },
   {
    "id": "55642",
@@ -21751,6 +21872,21 @@
     "Rallylydnad avancerad"
    ],
    "url": "www.markarydsbrukshundklubb.se"
+  },
+  {
+   "id": "57147",
+   "datum": "2027-09-18",
+   "slutdatum": "2027-09-18",
+   "typ": "Mentaltest (MT)",
+   "klubb": "Mönsterås Brukshundklubb",
+   "distrikt": "Småland",
+   "status": "opened",
+   "anmalan_start": "2026-12-21 10:49",
+   "anmalan_slut": "2027-08-28 23:59",
+   "klasser": [
+    "Mentaltest (MT)"
+   ],
+   "url": "www.monsterasbk.se"
   },
   {
    "id": "55083",
