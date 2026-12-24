@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23",
+ "uppdaterad": "2026-12-24",
  "tavlingar": [
   {
    "id": "55949",
@@ -328,7 +328,7 @@
    "typ": "Lydnad",
    "klubb": "Hallsbergs Brukshundklubb",
    "distrikt": "Närke",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-10-28 16:38",
    "anmalan_slut": "2026-12-16 23:59",
    "klasser": [
