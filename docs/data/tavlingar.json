@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-25",
+ "uppdaterad": "2026-12-26",
  "tavlingar": [
   {
    "id": "55949",
@@ -76,7 +76,7 @@
    "typ": "Rallylydnad",
    "klubb": "Luleå Brukshundklubb",
    "distrikt": "Övre Norrland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-10-29 16:37",
    "anmalan_slut": "2026-12-06 23:59",
    "klasser": [
@@ -507,7 +507,7 @@
    "typ": "Lydnad",
    "klubb": "Ragunda Brukshundklubb",
    "distrikt": "Mellannorrland",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-11-01 18:37",
    "anmalan_slut": "2026-12-20 23:59",
    "klasser": [
