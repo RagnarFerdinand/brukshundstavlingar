@@ -1,24 +1,6 @@
 {
- "uppdaterad": "2026-12-26",
+ "uppdaterad": "2026-12-27",
  "tavlingar": [
-  {
-   "id": "55949",
-   "datum": "2026-12-26",
-   "slutdatum": "2026-12-26",
-   "typ": "Rallylydnad",
-   "klubb": "Väsby Brukshundklubb",
-   "distrikt": "Uppland",
-   "status": "closed",
-   "anmalan_start": "2026-10-12 18:54",
-   "anmalan_slut": "2026-12-05 23:59",
-   "klasser": [
-    "Rallylydnad mästare",
-    "Rallylydnad mästare",
-    "Rallylydnad mästare",
-    "Rallylydnad mästare"
-   ],
-   "url": "http://vasbybrukshundklubb.se/"
-  },
   {
    "id": "54932",
    "datum": "2026-12-27",
@@ -1834,10 +1816,11 @@
    "klubb": "Södra Gotlands Brukshundklubb",
    "distrikt": "Gotland",
    "status": "opened",
-   "anmalan_start": "2026-10-26 13:07",
-   "anmalan_slut": "2027-02-06 23:59",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
-    "Lydnad Startklass"
+    "Lydnad Startklass",
+    "Lydnadsklass 1"
    ],
    "url": "www.sgbk.com"
   },
