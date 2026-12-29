@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28",
+ "uppdaterad": "2026-12-29",
  "tavlingar": [
   {
    "id": "55387",
@@ -549,7 +549,7 @@
    "typ": "Specialsök",
    "klubb": "Åhus Brukshundklubb",
    "distrikt": "Skåne",
-   "status": "late",
+   "status": "closed",
    "anmalan_start": "2026-11-09 15:20",
    "anmalan_slut": "2026-12-27 23:59",
    "klasser": [
@@ -2523,9 +2523,11 @@
    "klubb": "Jokkmokk Brukshundklubb",
    "distrikt": "Övre Norrland",
    "status": "opened",
-   "anmalan_start": "2026-12-07 19:12",
-   "anmalan_slut": "2027-02-27 23:59",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
+    "Rallylydnad nybörjare",
+    "Rallylydnad avancerad",
     "Rallylydnad nybörjare",
     "Rallylydnad avancerad"
    ],
@@ -2879,9 +2881,11 @@
    "klubb": "Jokkmokk Brukshundklubb",
    "distrikt": "Övre Norrland",
    "status": "opened",
-   "anmalan_start": "2026-12-07 19:12",
-   "anmalan_slut": "2027-02-28 23:59",
+   "anmalan_start": "",
+   "anmalan_slut": "",
    "klasser": [
+    "Rallylydnad fortsättning",
+    "Rallylydnad mästare",
     "Rallylydnad fortsättning",
     "Rallylydnad mästare"
    ],
@@ -4185,6 +4189,22 @@
     "Sök elitklass"
    ],
    "url": "http://www.jbhk.se"
+  },
+  {
+   "id": "57167",
+   "datum": "2027-04-10",
+   "slutdatum": "2027-04-10",
+   "typ": "Specialsök",
+   "klubb": "Kramfors Brukshundklubb",
+   "distrikt": "Mellannorrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-28 17:18",
+   "anmalan_slut": "2027-03-20 23:59",
+   "klasser": [
+    "Specialsök klass 1",
+    "Specialsök klass 2"
+   ],
+   "url": "www.kramfors-brukshundklubb.webnode.se"
   },
   {
    "id": "56043",
@@ -6324,6 +6344,21 @@
    "url": "http://www.hagforsbrukshundklubb.se"
   },
   {
+   "id": "57166",
+   "datum": "2027-04-24",
+   "slutdatum": "2027-04-24",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hagfors Brukshundklubb",
+   "distrikt": "Värmland-Dal",
+   "status": "opened",
+   "anmalan_start": "2026-12-28 15:08",
+   "anmalan_slut": "2027-04-03 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.hagforsbrukshundklubb.se"
+  },
+  {
    "id": "57136",
    "datum": "2027-04-24",
    "slutdatum": "2027-04-24",
@@ -7495,21 +7530,6 @@
    "url": "www.svenskacollieklubben.se"
   },
   {
-   "id": "56147",
-   "datum": "2027-05-01",
-   "slutdatum": "2027-05-01",
-   "typ": "Bruks",
-   "klubb": "Arboga Brukshundklubb",
-   "distrikt": "Västmanland",
-   "status": "opened",
-   "anmalan_start": "2026-10-19 07:46",
-   "anmalan_slut": "2027-04-10 23:59",
-   "klasser": [
-    "Spår elitklass"
-   ],
-   "url": "www.arbogabk.se"
-  },
-  {
    "id": "55743",
    "datum": "2027-05-01",
    "slutdatum": "2027-05-01",
@@ -8078,6 +8098,21 @@
     "Rallylydnad avancerad"
    ],
    "url": "http://www.osterakersbk.se"
+  },
+  {
+   "id": "56147",
+   "datum": "2027-05-02",
+   "slutdatum": "2027-05-02",
+   "typ": "Bruks",
+   "klubb": "Arboga Brukshundklubb",
+   "distrikt": "Västmanland",
+   "status": "opened",
+   "anmalan_start": "2026-10-19 07:46",
+   "anmalan_slut": "2027-04-11 23:59",
+   "klasser": [
+    "Spår elitklass"
+   ],
+   "url": "www.arbogabk.se"
   },
   {
    "id": "55926",
@@ -12669,6 +12704,21 @@
    "url": "http://www.gotenebk.com"
   },
   {
+   "id": "57161",
+   "datum": "2027-05-29",
+   "slutdatum": "2027-05-29",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hagfors Brukshundklubb",
+   "distrikt": "Värmland-Dal",
+   "status": "opened",
+   "anmalan_start": "2026-12-28 15:01",
+   "anmalan_slut": "2027-05-08 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.hagforsbrukshundklubb.se"
+  },
+  {
    "id": "56935",
    "datum": "2027-05-29",
    "slutdatum": "2027-05-29",
@@ -15744,6 +15794,21 @@
    "url": "https://www.gnesta-trosa-bk.se/"
   },
   {
+   "id": "57162",
+   "datum": "2027-06-19",
+   "slutdatum": "2027-06-19",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hagfors Brukshundklubb",
+   "distrikt": "Värmland-Dal",
+   "status": "opened",
+   "anmalan_start": "2026-12-28 15:02",
+   "anmalan_slut": "2027-05-29 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.hagforsbrukshundklubb.se"
+  },
+  {
    "id": "56847",
    "datum": "2027-06-19",
    "slutdatum": "2027-06-19",
@@ -18533,6 +18598,21 @@
     "Mentalbeskrivning (MH)"
    ],
    "url": "http:///www.flensbrukshundklubb.se"
+  },
+  {
+   "id": "57163",
+   "datum": "2027-08-15",
+   "slutdatum": "2027-08-15",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hagfors Brukshundklubb",
+   "distrikt": "Värmland-Dal",
+   "status": "opened",
+   "anmalan_start": "2026-12-28 15:03",
+   "anmalan_slut": "2027-07-25 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.hagforsbrukshundklubb.se"
   },
   {
    "id": "55605",
@@ -21470,6 +21550,21 @@
    "url": "www.gamlebybrukshundklubb.se"
   },
   {
+   "id": "57164",
+   "datum": "2027-09-12",
+   "slutdatum": "2027-09-12",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hagfors Brukshundklubb",
+   "distrikt": "Värmland-Dal",
+   "status": "opened",
+   "anmalan_start": "2026-12-28 15:04",
+   "anmalan_slut": "2027-08-22 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.hagforsbrukshundklubb.se"
+  },
+  {
    "id": "56216",
    "datum": "2027-09-12",
    "slutdatum": "2027-09-12",
@@ -22993,6 +23088,21 @@
     "Spår högre klass"
    ],
    "url": "www.enkopingsbk.se"
+  },
+  {
+   "id": "57165",
+   "datum": "2027-09-26",
+   "slutdatum": "2027-09-26",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Hagfors Brukshundklubb",
+   "distrikt": "Värmland-Dal",
+   "status": "opened",
+   "anmalan_start": "2026-12-28 15:06",
+   "anmalan_slut": "2027-09-05 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://www.hagforsbrukshundklubb.se"
   },
   {
    "id": "56172",
