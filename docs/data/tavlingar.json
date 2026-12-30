@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29",
+ "uppdaterad": "2026-12-30",
  "tavlingar": [
   {
    "id": "55387",
@@ -1710,6 +1710,21 @@
    "url": "www.skutskarsbrukshund.com"
   },
   {
+   "id": "57181",
+   "datum": "2027-02-27",
+   "slutdatum": "2027-02-27",
+   "typ": "Specialsök",
+   "klubb": "Söderhamns Brukshundklubb",
+   "distrikt": "Gävleborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-30 09:43",
+   "anmalan_slut": "2027-02-06 23:59",
+   "klasser": [
+    "Specialsök klass 1"
+   ],
+   "url": "http://www.soderhamnsbrukshundklubb.se/"
+  },
+  {
    "id": "56479",
    "datum": "2027-02-27",
    "slutdatum": "2027-02-27",
@@ -1807,6 +1822,22 @@
     "Rallylydnad avancerad"
    ],
    "url": "skeahundungdom.weebly.com"
+  },
+  {
+   "id": "57182",
+   "datum": "2027-02-28",
+   "slutdatum": "2027-02-28",
+   "typ": "Specialsök",
+   "klubb": "Söderhamns Brukshundklubb",
+   "distrikt": "Gävleborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-30 10:01",
+   "anmalan_slut": "2027-02-07 23:59",
+   "klasser": [
+    "Specialsök klass 2",
+    "Specialsök klass 3"
+   ],
+   "url": "http://www.soderhamnsbrukshundklubb.se/"
   },
   {
    "id": "55862",
@@ -4937,6 +4968,23 @@
     "Spår elitklass"
    ],
    "url": "https://brukshundklubben.se/savsjo-brukshundklubb"
+  },
+  {
+   "id": "57169",
+   "datum": "2027-04-11",
+   "slutdatum": "2027-04-11",
+   "typ": "Bruks",
+   "klubb": "Tidaholms Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 16:53",
+   "anmalan_slut": "2027-03-21 23:59",
+   "klasser": [
+    "Sök lägre klass",
+    "Sök högre klass",
+    "Sök elitklass"
+   ],
+   "url": "http://www.tidaholmsbk.se"
   },
   {
    "id": "55852",
@@ -8488,6 +8536,22 @@
    "url": "http://www.soderkopingsbk.com"
   },
   {
+   "id": "57170",
+   "datum": "2027-05-02",
+   "slutdatum": "2027-05-02",
+   "typ": "Bruks",
+   "klubb": "Tidaholms Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 16:53",
+   "anmalan_slut": "2027-04-11 23:59",
+   "klasser": [
+    "Spår lägre klass",
+    "Spår högre klass"
+   ],
+   "url": "http://www.tidaholmsbk.se"
+  },
+  {
    "id": "55205",
    "datum": "2027-05-02",
    "slutdatum": "2027-05-02",
@@ -8899,6 +8963,21 @@
     "Rallylydnad avancerad"
    ],
    "url": "http://www.soderhamnsbrukshundklubb.se/"
+  },
+  {
+   "id": "57171",
+   "datum": "2027-05-06",
+   "slutdatum": "2027-05-06",
+   "typ": "Bruks",
+   "klubb": "Tidaholms Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 16:53",
+   "anmalan_slut": "2027-04-15 23:59",
+   "klasser": [
+    "Spår appellklass"
+   ],
+   "url": "http://www.tidaholmsbk.se"
   },
   {
    "id": "54963",
@@ -10498,6 +10577,21 @@
    "url": ""
   },
   {
+   "id": "57174",
+   "datum": "2027-05-15",
+   "slutdatum": "2027-05-15",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Skellefteå Brukshundklubb",
+   "distrikt": "Övre Norrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 15:55",
+   "anmalan_slut": "2027-04-24 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://skeabk.se/"
+  },
+  {
    "id": "56957",
    "datum": "2027-05-15",
    "slutdatum": "2027-05-15",
@@ -11663,6 +11757,21 @@
     "Mentalbeskrivning (MH)"
    ],
    "url": "http://www.sjobobk.se"
+  },
+  {
+   "id": "57175",
+   "datum": "2027-05-22",
+   "slutdatum": "2027-05-22",
+   "typ": "Mentaltest (MT)",
+   "klubb": "Skellefteå Brukshundklubb",
+   "distrikt": "Övre Norrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 15:57",
+   "anmalan_slut": "2027-05-01 23:59",
+   "klasser": [
+    "Mentaltest (MT)"
+   ],
+   "url": "http://skeabk.se/"
   },
   {
    "id": "56610",
@@ -14293,7 +14402,7 @@
    "typ": "Rallylydnad",
    "klubb": "Bjuvs Brukshundklubb",
    "distrikt": "Skåne",
-   "status": "published",
+   "status": "opened",
    "anmalan_start": "2026-09-23 18:47",
    "anmalan_slut": "2027-05-16 23:59",
    "klasser": [
@@ -14308,7 +14417,7 @@
    "typ": "Rallylydnad",
    "klubb": "Bjuvs Brukshundklubb",
    "distrikt": "Skåne",
-   "status": "published",
+   "status": "opened",
    "anmalan_start": "2026-12-27 19:07",
    "anmalan_slut": "2027-05-16 23:59",
    "klasser": [
@@ -16309,6 +16418,21 @@
     "IGP-3"
    ],
    "url": ""
+  },
+  {
+   "id": "57176",
+   "datum": "2027-06-20",
+   "slutdatum": "2027-06-20",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Skellefteå Brukshundklubb",
+   "distrikt": "Övre Norrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 16:00",
+   "anmalan_slut": "2027-05-30 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://skeabk.se/"
   },
   {
    "id": "55588",
@@ -19321,6 +19445,21 @@
    "url": "www.osby-brukshundklubb.se"
   },
   {
+   "id": "57177",
+   "datum": "2027-08-22",
+   "slutdatum": "2027-08-22",
+   "typ": "Mentaltest (MT)",
+   "klubb": "Skellefteå Brukshundklubb",
+   "distrikt": "Övre Norrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 16:01",
+   "anmalan_slut": "2027-08-01 23:59",
+   "klasser": [
+    "Mentaltest (MT)"
+   ],
+   "url": "http://skeabk.se/"
+  },
+  {
    "id": "55965",
    "datum": "2027-08-22",
    "slutdatum": "2027-08-22",
@@ -20793,6 +20932,21 @@
    "url": ""
   },
   {
+   "id": "57178",
+   "datum": "2027-09-05",
+   "slutdatum": "2027-09-05",
+   "typ": "Mentalbeskrivning (MH)",
+   "klubb": "Skellefteå Brukshundklubb",
+   "distrikt": "Övre Norrland",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 16:04",
+   "anmalan_slut": "2027-08-15 23:59",
+   "klasser": [
+    "Mentalbeskrivning (MH)"
+   ],
+   "url": "http://skeabk.se/"
+  },
+  {
    "id": "56194",
    "datum": "2027-09-05",
    "slutdatum": "2027-09-05",
@@ -21693,6 +21847,21 @@
     "IGP-3"
    ],
    "url": "http://www.sodertaljebk.se/Start"
+  },
+  {
+   "id": "57172",
+   "datum": "2027-09-12",
+   "slutdatum": "2027-09-12",
+   "typ": "Bruks",
+   "klubb": "Tidaholms Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 16:54",
+   "anmalan_slut": "2027-08-22 23:59",
+   "klasser": [
+    "Spår elitklass"
+   ],
+   "url": "http://www.tidaholmsbk.se"
   },
   {
    "id": "55868",
@@ -24777,6 +24946,22 @@
     "Spår appellklass"
    ],
    "url": "http://www.kalmarbk.com"
+  },
+  {
+   "id": "57173",
+   "datum": "2027-10-17",
+   "slutdatum": "2027-10-17",
+   "typ": "Bruks",
+   "klubb": "Tidaholms Brukshundklubb",
+   "distrikt": "Skaraborg",
+   "status": "opened",
+   "anmalan_start": "2026-12-29 16:53",
+   "anmalan_slut": "2027-09-26 23:59",
+   "klasser": [
+    "Spår appellklass",
+    "Sök appellklass"
+   ],
+   "url": "http://www.tidaholmsbk.se"
   },
   {
    "id": "56724",
