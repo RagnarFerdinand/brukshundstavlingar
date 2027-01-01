@@ -1,36 +1,6 @@
 {
- "uppdaterad": "2026-12-31",
+ "uppdaterad": "2027-01-01",
  "tavlingar": [
-  {
-   "id": "55387",
-   "datum": "2026-12-31",
-   "slutdatum": "2026-12-31",
-   "typ": "Rallylydnad",
-   "klubb": "SBK:s Göteborgsavdelning",
-   "distrikt": "Västra",
-   "status": "closed",
-   "anmalan_start": "2026-08-20 09:59",
-   "anmalan_slut": "2026-12-10 23:59",
-   "klasser": [
-    "Rallylydnad nybörjare"
-   ],
-   "url": "http://www.sbkgoteborg.se/"
-  },
-  {
-   "id": "55715",
-   "datum": "2026-12-31",
-   "slutdatum": "2026-12-31",
-   "typ": "Specialsök",
-   "klubb": "SBK:s Göteborgsavdelning",
-   "distrikt": "Västra",
-   "status": "closed",
-   "anmalan_start": "2026-09-30 05:26",
-   "anmalan_slut": "2026-12-10 23:59",
-   "klasser": [
-    "Specialsök klass 2"
-   ],
-   "url": "http://www.sbkgoteborg.se/"
-  },
   {
    "id": "55447",
    "datum": "2027-01-01",
@@ -1004,7 +974,7 @@
    "typ": "Specialsök",
    "klubb": "Linköpings Brukshundklubb",
    "distrikt": "Östergötland",
-   "status": "opened",
+   "status": "published",
    "anmalan_start": "2026-12-14 10:02",
    "anmalan_slut": "2027-01-16 23:59",
    "klasser": [
